@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Minute Data · Get paid to record your work · O'WOW</title>
+<meta name="description" content="Snap and record. Wear your phone on a head mount while you work and earn US dollars for every approved hour. We only need your hands, never your face.">
+<meta name="theme-color" content="#111110">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Minute Data · Get paid to record your work · O'WOW">
+<meta property="og:description" content="Snap and record. Wear your phone on a head mount while you work and earn US dollars for every approved hour. We only need your hands, never your face.">
+<link rel="preload" as="image" href="assets/scene-worker.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="owow.css?v=32">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 204 204"><path d="M186.983 68.8147C192.221 66.802 198.153 69.4091 199.633 74.8225C205.268 95.4387 204.28 117.404 196.66 137.556C187.836 160.889 170.737 180.162 148.62 191.702C126.503 203.242 100.914 206.243 76.7275 200.134C52.5407 194.024 31.4466 179.23 17.4635 158.571C3.4804 137.912 -2.41445 112.831 0.901892 88.1058C4.21823 63.3807 16.514 40.7395 35.4469 24.4952C54.3798 8.25101 78.6267 -0.461016 103.569 0.018797C125.109 0.433181 145.868 7.67845 162.914 20.5719C167.389 23.9575 167.605 30.4333 163.79 34.5488C159.975 38.6643 153.577 38.8473 149.018 35.5747C135.7 26.0145 119.727 20.6562 103.178 20.3379C83.2242 19.954 63.8267 26.9236 48.6803 39.919C33.534 52.9144 23.6974 71.0274 21.0443 90.8075C18.3913 110.588 23.1072 130.652 34.2936 147.18C45.4801 163.707 62.3554 175.542 81.7048 180.43C101.054 185.318 121.526 182.917 139.219 173.685C156.913 164.453 170.592 149.034 177.651 130.367C183.505 114.885 184.467 98.065 180.541 82.1477C179.197 76.699 181.744 70.8274 186.983 68.8147Z" fill="currentColor"/><path d="M86.1381 85.1904L116.84 136.726C117.927 138.55 120.56 138.576 121.683 136.774L187.989 30.366" stroke="currentColor" stroke-width="14.8877" stroke-linecap="round" fill="none"/><path d="M41.8231 88.1436L76.0883 142.495" stroke="currentColor" stroke-width="14.8877" stroke-linecap="round"/></symbol>
+    <symbol id="i-arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chk" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></g></symbol>
+    <symbol id="i-dollar" viewBox="0 0 24 24"><path d="M12 3v18M16.5 7.5c-.9-1.2-2.5-1.8-4.5-1.8-2.5 0-4 1.2-4 3 0 4.2 8.5 2.2 8.5 6.5 0 1.9-1.7 3.2-4.5 3.2-2.2 0-3.9-.7-4.9-2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></g></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v4h-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.7"/><path d="M16 14.6c2.7-.3 5 1.2 5.5 4.6"/></g></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="3" y="7" width="13" height="10" rx="2"/><path d="M16 10.5l5-3v9l-5-3z"/></g></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></g></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9l8-5 8 5v12M9 21v-6h6v6M3 21h18"/></g></symbol>
+    <symbol id="i-head" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="15" r="6"/><rect x="8" y="3" width="8" height="5" rx="1.2"/><path d="M6.5 11.5c3.5-1.6 7.5-1.6 11 0"/><path d="M14 5.5h.01"/></g></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
+    <symbol id="i-noscreen" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M3 3l18 18"/></g></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 20h16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L4 17l3 3 5.3-5.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-2.5z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-kitchen" viewBox="0 0 24 24"><path d="M7 3v18M4.5 3v5a2.5 2.5 0 0 0 5 0V3M17 21V3c-2 1-3 3.5-3 6.5S15 13 17 13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-factory" viewBox="0 0 24 24"><path d="M3 21V11l5 3v-3l5 3v-3l5 3V4h3v17z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.8l10.2-6.8a1 1 0 0 0 0-1.6L9.6 4.4C8.9 3.9 8 4.4 8 5.2z" fill="currentColor"/></symbol>
+    <symbol id="i-apple" viewBox="0 0 24 24"><path fill="currentColor" d="M16.4 12.7c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.5-1-2.5-3.9zM14 5.6c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></symbol>
+    <symbol id="i-gplay" viewBox="0 0 24 24"><path fill="currentColor" d="M5.2 2.6c-.5.3-.8.8-.8 1.5v15.8c0 .7.3 1.2.8 1.5l9.1-9.4zM15.6 13.4l2.6 2.6-10.7 6c-.4.2-.9.3-1.3.2zM19.5 9.4l2 1.1c1 .6 1 2.3 0 2.9l-2 1.1-2.9-2.6zM7.5 2l10.7 6-2.6 2.6-9.4-8.8c.4-.1.9 0 1.3.2z"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24"><path d="M8 12.5V6a1.5 1.5 0 0 1 3 0v5M11 10.5V4.5a1.5 1.5 0 0 1 3 0V11M14 10.5V6a1.5 1.5 0 0 1 3 0v6M17 10a1.5 1.5 0 0 1 3 0v5.5A5.5 5.5 0 0 1 14.5 21h-1.2c-2 0-3.6-.9-4.7-2.5L4.9 13a1.6 1.6 0 0 1 2.5-2l.6.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-steady" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></g></symbol>
+    <symbol id="i-noface" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M9 10h.01M15 10h.01M9 15c1.7 1.2 4.3 1.2 6 0M4.5 4.5l15 15"/></g></symbol>
+    <symbol id="i-support" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13" width="4" height="6" rx="1.5"/><rect x="17" y="13" width="4" height="6" rx="1.5"/><path d="M19 19c0 1.5-1.5 2.5-4 2.5h-2"/></g></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l9.5 16.5h-19z"/><path d="M12 10v4.5M12 17.5h.01"/></g></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/></g></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></g></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 10v10h16V10M3 10l1.5-6h15L21 10M3 10a2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0 3 2.4M10 20v-5h4v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="i-smile" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 14c1.9 2 5.1 2 7 0M9 9.5h.01M15 9.5h.01"/></g></symbol>
+    <symbol id="i-ear" viewBox="0 0 24 24"><path d="M7 9a5 5 0 0 1 10 0c0 3-3 4-3 7a3 3 0 0 1-5.5 1.6M10 9a2 2 0 0 1 4 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3L5 13.5h6L10 21l8-10.5h-6z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6h10M10 12h10M10 18h10"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></g></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-mic-off" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M4 4l16 16"/></g></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M3.5 7.5L12 3l8.5 4.5v9L12 21l-8.5-4.5z"/><path d="M3.5 7.5L12 12l8.5-4.5M12 12v9"/></g></symbol>
+</svg>
+<div class="topbar" role="region" aria-label="Announcement">
+  <span class="live"><i></i>Now live</span>
+  <span class="msg">[ Minute Data ] · Paid in US dollars for every approved hour · Head mount covered up to $20</span>
+  <a href="captain.html"><span class="long">Know other workers?&nbsp;</span>Become a Captain <span class="box"><svg aria-hidden="true"><use href="#i-arr"/></svg></span></a>
+</div>
+<header class="nav">
+  <div class="nav-in">
+    <a class="logo" href="https://owowlabs.ai" aria-label="O'WOW home"><svg aria-hidden="true"><use href="#logo"/></svg>O’WOW<span class="sub">Minute Data</span></a>
+    <nav class="nav-links" aria-label="Page sections"><a href="#action">See it in action</a><a href="#habits">What gets approved</a><a href="#how">How it works</a><a href="#qualify">Who qualifies</a><a href="#faq">FAQ</a></nav>
+    <div class="nav-cta"><a class="btn btn-primary btn-sm" href="#apply" data-to-form>Check if I qualify<svg aria-hidden="true"><use href="#i-arr"/></svg></a></div>
+  </div>
+</header>
+
+<main class="frame">
+
+<!-- HERO: copy + scene on the left, the form above the fold on the right -->
+<section class="blk hero v5" aria-labelledby="hero-h">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="hero-copy">
+    <div class="top">
+      <span class="label">Extra income in US dollars<span class="cur"></span></span>
+      <h1 id="hero-h">Same job. Same shift. <span class="dim">Now paid to record it.</span></h1>
+      <p class="lede"><b>Snap and record.</b> Wear your phone on a head mount while you do your normal work, and get paid in US dollars for every approved hour.</p>
+      <ul class="hero-points"><li><svg aria-hidden="true"><use href="#i-chk"/></svg>Keep your current job</li><li><svg aria-hidden="true"><use href="#i-chk"/></svg>Paid twice a month</li><li><svg aria-hidden="true"><use href="#i-chk"/></svg>No fees, ever</li></ul>
+    </div>
+  </div>
+  <figure class="hero-media">
+    <img src="assets/scene-worker.webp" width="1920" height="1200" fetchpriority="high" alt="Illustration: a worker at a workbench wears an orange head strap with a phone at forehead level. A soft orange beam from the phone falls on their hands as they work on a gear.">
+    <div class="media-top"><span class="chip"><span class="rec-dot"></span>REC <span class="tnum" data-clock>00:24:16</span></span><span class="chip"><svg aria-hidden="true"><use href="#i-chk"/></svg>Hands in frame</span></div>
+    <figcaption class="media-cap"><span><b>Your normal shift, recorded hands-first</b><span>Phone at forehead level · elastic head mount</span></span><a class="media-link" href="#action">See it in action<svg aria-hidden="true"><use href="#i-arr"/></svg></a></figcaption>
+  </figure>
+  <div class="hero-form">
+    <form class="form form-hero" id="h-form" data-form="contributor" novalidate data-hero-form>
+      <div class="form-head" data-f="head">
+        <div class="prog" aria-hidden="true"><span data-f="prog-l">Step 1 of 2</span><span class="bar"><i data-f="prog-b"></i></span></div>
+        <h2 class="form-title" data-f="title">Check if you qualify</h2>
+      </div>
+      <fieldset class="fs" data-f="s1">
+        <legend class="sr">Check if you qualify</legend>
+        <div class="field"><label for="h-country">Where do you live?</label><select class="input" id="h-country" data-f="country" name="country" required autocomplete="country-name"><option value="">Select your country</option></select></div>
+        <div class="field"><label for="h-phone">Which phone do you have?</label>
+          <select class="input" id="h-phone" data-f="phone" name="phone_model" required>
+            <option value="">Select your phone</option>
+            <optgroup label="iPhone"><option value="iphone-ok">iPhone 12, 13, 14, 15, 16 or 17</option><option value="iphone-e">iPhone 16e or 17e</option><option value="iphone-old">iPhone 11 or older</option></optgroup>
+            <optgroup label="Android"><option value="pixel-ok">Google Pixel 6 or newer</option><option value="samsung-ok">Samsung Galaxy S21 or newer</option><option value="android-other">Another Android phone</option></optgroup>
+          </select></div>
+        <div class="field"><label for="h-job">What’s your job?</label><select class="input" id="h-job" data-f="job" name="job" required><option value="">Select your job</option></select></div>
+        <div data-f="verdict" aria-live="polite"></div>
+        <button class="btn btn-primary btn-lg btn-block" type="button" data-f="next">Continue<svg aria-hidden="true"><use href="#i-arr"/></svg></button>
+      </fieldset>
+      <fieldset class="fs" data-f="s2" hidden>
+        <legend class="sr">Your contact details</legend>
+        <div class="field"><label for="h-name">Full name</label><input class="input" id="h-name" data-f="name" name="name" autocomplete="name" placeholder="Your name" required></div>
+        <div class="field"><label for="h-wa">WhatsApp number</label>
+          <div class="tel"><span class="cc" data-f="cc" aria-label="Country code">+</span><input class="input" id="h-wa" data-f="wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="300 000 0000" required></div>
+          <span class="hint">We send your invitation code and next steps here. No spam.</span></div>
+        <button type="button" class="linkbtn" data-f="ref-toggle" data-ref-toggle>I have an invite code from a Captain</button>
+        <div class="field" data-f="ref-wrap" data-ref-wrap hidden><label for="h-ref">Captain’s invite code</label><input class="input" id="h-ref" data-f="ref" data-ref name="invite_code" placeholder="e.g. CAP-4821" autocomplete="off"></div>
+        <button class="btn btn-primary btn-lg btn-block" type="submit" data-f="submit">Apply now<svg aria-hidden="true"><use href="#i-arr"/></svg></button>
+        <button type="button" class="linkbtn" data-f="back">Back to step 1</button>
+      </fieldset>
+      <div data-f="s3" hidden class="done" tabindex="-1">
+        <span class="okb"><svg aria-hidden="true"><use href="#i-chk"/></svg></span>
+        <h3>You’re in. <span class="dim">Check WhatsApp.</span></h3>
+        <p class="t-2">We’ll message you with your invitation code, your country’s rate and what to do next:</p>
+        <ol><li>Order a head mount. It takes at least 3 days to arrive, and the cost is covered 100%, up to US$20.</li><li>Install the Minute Data app with your invitation code and submit a 1-minute test video.</li><li>Record your first real clips at work, as early as this week.</li></ol>
+        <div class="stores "><a class="store" href="https://apps.apple.com/us/app/-/id6760918280" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-apple"/></svg><span><small>Download on the</small><b>App Store</b></span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.bakerdata.minute" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-gplay"/></svg><span><small>Get it on</small><b>Google Play</b></span></a></div>
+      </div>
+      <p class="formfoot" data-f="foot">Takes 2 minutes · No fees, ever · <a href="https://owowlabs.ai/terms">Terms</a> and <a href="https://owowlabs.ai/privacy">privacy</a></p>
+    </form>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="blk flush" aria-label="Program at a glance">
+  <div class="stats">
+    <div class="stat"><b data-count="100" data-suffix="%">100%</b><span>Head mount expense covered, up to $20</span></div>
+    <div class="stat stat-team"><div class="avs" aria-hidden="true"><i>EN</i><i>ES</i><i>PT</i><em></em></div><span>Dedicated support team, in your language</span></div>
+    <div class="stat"><b data-count="2" data-suffix="×">2×</b><span>Payouts a month, in US dollars</span></div>
+    <div class="stat"><b>3–5</b><span>Days to review each clip</span></div>
+  </div>
+</section>
+
+<!-- SEE IT IN ACTION -->
+<section class="blk" id="action" aria-labelledby="ov-h">
+  <div class="head-row" data-reveal>
+    <div class="head">
+      <span class="label">See it in action</span>
+      <h2 id="ov-h">You work. Your phone records. <span class="dim">We review and pay.</span></h2>
+    </div>
+    <p class="head-note">We don’t need anyone’s face or audio. <b>We only need you to film your hands at work.</b></p>
+  </div>
+  <!-- Real clip: put the file in assets/clips/ and set data-video="assets/clips/see-it-in-action.mp4". A play button appears. -->
+  <figure class="clip" data-clip data-video="" data-reveal>
+    <img src="assets/clip-pov.webp" width="1920" height="1080" loading="lazy" alt="First-person view from the head-mounted phone: two hands at a workbench working on a gear, with screwdrivers, a parts tray and a toolbox nearby.">
+    <i class="br tl"></i><i class="br tr"></i><i class="br bl"></i><i class="br bb"></i>
+    <span class="tbox" style="left:39.6%;top:46.5%;width:7.6%;height:12.5%"><em>Hand</em></span>
+    <span class="tbox" style="left:54.3%;top:49.6%;width:7.6%;height:12.5%"><em>Hand</em></span>
+    <div class="clip-top"><span class="chip"><span class="rec-dot"></span>REC <span class="tnum" data-clock>00:12:40</span></span><span class="chip">What the phone sees</span></div>
+    <div class="clip-bot">
+      <span class="chip yes"><svg aria-hidden="true"><use href="#i-chk"/></svg>Hands</span><span class="chip yes"><svg aria-hidden="true"><use href="#i-chk"/></svg>Tools</span><span class="chip yes"><svg aria-hidden="true"><use href="#i-chk"/></svg>Your work</span>
+      <span class="chip no"><svg aria-hidden="true"><use href="#i-x"/></svg>Faces</span><span class="chip no"><svg aria-hidden="true"><use href="#i-x"/></svg>Audio</span>
+    </div>
+    <button class="play" type="button" data-play hidden aria-label="Play the clip"><svg aria-hidden="true"><use href="#i-play"/></svg></button>
+  </figure>
+  <div class="tri" data-stagger>
+    <div>
+      <div class="top"><h3>Record your normal shift</h3><span class="bracket">[ You ]</span></div>
+      <div class="glyph glyph-scene"><div class="scene sc-rec" aria-hidden="true">
+  <div class="vf"><svg class="pov-art" viewBox="0 250 280 230" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><linearGradient id="sc-bench" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34322F"/><stop offset="1" stop-color="#181817"/></linearGradient>
+<radialGradient id="sc-lamp" cx=".5" cy=".55" r=".6"><stop offset="0" stop-color="#FF5A1F" stop-opacity=".22"/><stop offset="1" stop-color="#FF5A1F" stop-opacity="0"/></radialGradient></defs>
+<rect y="200" width="280" height="300" fill="#22211F"/>
+<polygon points="0,290 280,270 280,560 0,560" fill="url(#sc-bench)"/><path d="M0 290 L280 270" stroke="#fff" stroke-opacity=".14"/>
+<ellipse cx="140" cy="380" rx="150" ry="120" fill="url(#sc-lamp)"/>
+<g transform="translate(140 372)"><circle r="56" fill="#2a2a28" stroke="#8f8f8a" stroke-width="3"/><circle r="22" fill="#171716" stroke="#b5b5b0" stroke-width="3"/><g fill="#d0d0cb"><circle cx="0" cy="-40" r="5"/><circle cx="38" cy="-12" r="5"/><circle cx="24" cy="33" r="5"/><circle cx="-24" cy="33" r="5"/><circle cx="-38" cy="-12" r="5"/></g></g>
+<g class="hand-l"><path d="M-10 560 L70 420" stroke="#45474c" stroke-width="58" stroke-linecap="round"/><path d="M70 420 L96 392" stroke="#55585e" stroke-width="40" stroke-linecap="round"/></g>
+<g class="hand-r"><path d="M300 560 L214 432" stroke="#45474c" stroke-width="58" stroke-linecap="round"/><path d="M214 432 L190 404" stroke="#55585e" stroke-width="40" stroke-linecap="round"/><path d="M190 404 L170 346" stroke="#cbcbc6" stroke-width="9" stroke-linecap="round"/><circle cx="166" cy="336" r="12" fill="none" stroke="#cbcbc6" stroke-width="7"/></g>
+</svg>
+    <i class="br tl"></i><i class="br tr"></i><i class="br bl"></i><i class="br bb"></i>
+    <span class="vf-top"><span class="recp"><i></i>REC <b class="tnum" data-clock>00:24:16</b></span><span class="appn">Minute Data</span></span>
+    <span class="vf-bot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Hands and tools in frame</span>
+    <span class="scanln"></span>
+  </div>
+  <div class="sc-row"><span>Clip 3 of today</span><span class="sc-prog"><i></i></span><span class="tnum">1–30 min</span></div>
+</div></div>
+      <p>Wear the head mount, press record and do your job. Clips of 1 to 30 minutes.</p>
+      <div class="row-cta"><a class="pill" href="#how">See the steps</a></div>
+    </div>
+    <div>
+      <div class="top"><h3>A real person reviews every clip</h3><span class="bracket">[ O’WOW ]</span></div>
+      <div class="glyph glyph-scene"><div class="scene sc-rev" aria-hidden="true">
+  <div class="rv-top">
+    <div class="rv-thumb"><svg class="pov-art" viewBox="0 250 280 230" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><linearGradient id="sc-bench" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34322F"/><stop offset="1" stop-color="#181817"/></linearGradient>
+<radialGradient id="sc-lamp" cx=".5" cy=".55" r=".6"><stop offset="0" stop-color="#FF5A1F" stop-opacity=".22"/><stop offset="1" stop-color="#FF5A1F" stop-opacity="0"/></radialGradient></defs>
+<rect y="200" width="280" height="300" fill="#22211F"/>
+<polygon points="0,290 280,270 280,560 0,560" fill="url(#sc-bench)"/><path d="M0 290 L280 270" stroke="#fff" stroke-opacity=".14"/>
+<ellipse cx="140" cy="380" rx="150" ry="120" fill="url(#sc-lamp)"/>
+<g transform="translate(140 372)"><circle r="56" fill="#2a2a28" stroke="#8f8f8a" stroke-width="3"/><circle r="22" fill="#171716" stroke="#b5b5b0" stroke-width="3"/><g fill="#d0d0cb"><circle cx="0" cy="-40" r="5"/><circle cx="38" cy="-12" r="5"/><circle cx="24" cy="33" r="5"/><circle cx="-24" cy="33" r="5"/><circle cx="-38" cy="-12" r="5"/></g></g>
+<g class="hand-l"><path d="M-10 560 L70 420" stroke="#45474c" stroke-width="58" stroke-linecap="round"/><path d="M70 420 L96 392" stroke="#55585e" stroke-width="40" stroke-linecap="round"/></g>
+<g class="hand-r"><path d="M300 560 L214 432" stroke="#45474c" stroke-width="58" stroke-linecap="round"/><path d="M214 432 L190 404" stroke="#55585e" stroke-width="40" stroke-linecap="round"/><path d="M190 404 L170 346" stroke="#cbcbc6" stroke-width="9" stroke-linecap="round"/><circle cx="166" cy="336" r="12" fill="none" stroke="#cbcbc6" stroke-width="7"/></g>
+</svg><span class="rv-play"></span></div>
+    <div class="rv-meta"><b>Engine repair · 24 min</b><span>Bogotá · uploaded today</span><span class="rv-who"><i>R</i>O’WOW reviewer</span></div>
+  </div>
+  <div class="rv-line"><i class="rv-head"></i><i class="rv-mk" style="left:22%"></i><i class="rv-mk" style="left:51%"></i><i class="rv-mk" style="left:78%"></i></div>
+  <ul class="rv-checks">
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Hands and tools visible</li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Real work at a workplace</li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Camera steady</li>
+  </ul>
+  <span class="rv-stamp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Approved · 24 min</span>
+</div></div>
+      <p>Reviews take 3 to 5 business days. You always see which clips were approved.</p>
+      <div class="row-cta"><a class="pill" href="#habits">What gets approved</a></div>
+    </div>
+    <div>
+      <div class="top"><h3>Get paid in US dollars</h3><span class="bracket">[ You ]</span></div>
+      <div class="glyph glyph-scene"><div class="scene sc-pay" aria-hidden="true">
+  <div class="py-head"><span>Earnings</span><span class="tag">Example</span></div>
+  <div class="py-big"><b class="tnum">12.5 h</b><span>approved this period</span></div>
+  <div class="py-bars">
+    <div><i style="--h:42%"></i><i style="--h:58%"></i><span>Oct</span></div>
+    <div><i style="--h:50%"></i><i style="--h:66%"></i><span>Nov</span></div>
+    <div><i style="--h:61%"></i><i class="now" style="--h:78%"></i><span>Dec</span></div>
+  </div>
+  <div class="py-toast"><span class="py-ic">$</span><span><b>Payout sent · USD</b><small>Wise or bank transfer · twice a month</small></span><span class="py-amt">USD</span></div>
+</div></div>
+      <p>Approved hours × your country’s rate, paid twice a month by Wise or bank transfer.</p>
+      <div class="row-cta"><a class="pill" href="#pay">How pay works</a></div>
+    </div>
+  </div>
+
+</section>
+
+<!-- WHAT GETS APPROVED (paper) -->
+<section class="blk" id="habits" aria-labelledby="wear-h">
+  <div class="paper on-paper" data-reveal>
+    <div class="stack">
+      <span class="label">What gets approved</span>
+      <h2 id="wear-h">Hands in the shot. <span class="dim">Camera steady.</span></h2>
+      <p class="lede">You’re paid for approved hours, so these six habits matter. Make sure you’re allowed to record at your workplace before you start.</p>
+      <ul class="checklist icons">
+        <li><span class="n" aria-hidden="true"><svg aria-hidden="true"><use href="#i-head"/></svg></span><span><b>Phone at forehead level</b>Tilted down a little, lens facing your work.</span></li>
+        <li class="key"><span class="n" aria-hidden="true"><svg aria-hidden="true"><use href="#i-hand"/></svg></span><span><b>Show your hands as much as possible</b>Keep both hands and your tools in the middle of the frame.</span></li>
+        <li class="key"><span class="n" aria-hidden="true"><svg aria-hidden="true"><use href="#i-steady"/></svg></span><span><b>Keep the camera steady</b>Move your head slowly. Avoid quick turns and shaking.</span></li>
+        <li><span class="n" aria-hidden="true"><svg aria-hidden="true"><use href="#i-sun"/></svg></span><span><b>Good lighting</b>Work where your hands and tools are clearly visible.</span></li>
+        <li><span class="n" aria-hidden="true"><svg aria-hidden="true"><use href="#i-building"/></svg></span><span><b>Real work only</b>Your normal tasks at a commercial workplace, not at home.</span></li>
+        <li><span class="n" aria-hidden="true"><svg aria-hidden="true"><use href="#i-noface"/></svg></span><span><b>No faces or screens</b>Point the camera at your work, not at people or screens.</span></li>
+      </ul>
+    </div>
+    <div class="art photo-art">
+      <figure class="render-wrap photo">
+        <img src="assets/headmount-studio.webp" width="1280" height="1600" loading="lazy" alt="Studio product shot: a white display bust wearing an orange elastic head strap, with a phone clamped at forehead level. An orange beam from the phone's lens falls on a gear and wrench on a small work tile.">
+        <span class="callout" style="left:4%;top:13%"><b>1</b>Phone at forehead, lens out</span>
+        <span class="callout" style="right:4%;top:7%"><b>2</b>Elastic strap</span>
+        <span class="callout" style="left:42%;top:80%"><b>3</b>Hands stay in frame</span>
+        <figcaption class="photo-cap"><span>Fig. 01 · Recording setup</span><span>Any elastic head mount</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="blk" id="how" aria-labelledby="how-h">
+  <div class="head-row" data-reveal>
+    <div class="head">
+      <span class="label">How it works</span>
+      <h2 id="how-h">Five steps from form <span class="dim">to first payout.</span></h2>
+    </div>
+    <p>Select a step to see exactly what you’ll see on your phone.</p>
+  </div>
+  <div class="stepper" data-stepper data-autoplay="3600" data-reveal>
+    <div class="steps" role="tablist" aria-label="Steps to start earning" aria-orientation="vertical">
+      <button class="step" role="tab" id="t1" aria-controls="p1" aria-selected="true"><span class="n">01</span><span><b>Fill out the form</b><small>Your country, phone and job. You see right away if you qualify.</small></span><span class="tag">2 min</span></button>
+      <button class="step" role="tab" id="t2" aria-controls="p2" aria-selected="false"><span class="n">02</span><span><b>Get your head mount</b><small>Order an elastic phone head mount. It takes at least 3 days to arrive, and the cost is covered 100%, up to $20.</small></span><span class="tag">3+ days</span></button>
+      <button class="step" role="tab" id="t3" aria-controls="p3" aria-selected="false"><span class="n">03</span><span><b>Install Minute Data</b><small>Install the Minute Data app with the invitation code we send you. Submit a 1-minute test video offline.</small></span><span class="tag">5 min</span></button>
+      <button class="step" role="tab" id="t4" aria-controls="p4" aria-selected="false"><span class="n">04</span><span><b>Record your real work</b><small>Record clips of 1 to 30 minutes while you do your normal job.</small></span><span class="tag">Your shift</span></button>
+      <button class="step" role="tab" id="t5" aria-controls="p5" aria-selected="false"><span class="n">05</span><span><b>Get reviewed and paid</b><small>A real person reviews each clip. Approved hours are paid in US dollars.</small></span><span class="tag">3–5 days</span></button>
+    </div>
+    <div class="screen-wrap" aria-live="polite">
+      <div class="panel" id="p1" role="tabpanel" aria-labelledby="t1">
+        <div class="panel-top"><span class="bracket">[ Step 01 / 05 ]</span><span class="tag">2 minutes</span></div>
+        <div class="panel-vis">
+          <div class="app">
+            <div class="app-bar"><span>Apply</span><span>Step 1 of 2</span></div>
+            <h4>Check if you qualify</h4>
+            <div class="fld">Colombia<span>Country</span></div>
+            <div class="fld">iPhone 13<span>Phone</span></div>
+            <div class="fld">Vehicle service and repair<span>Job</span></div>
+            <div class="ok"><svg aria-hidden="true"><use href="#i-chk"/></svg>You qualify. Add your WhatsApp to finish.</div>
+          </div>
+        </div>
+        <div class="panel-foot"><p>Your invitation code, next steps and your country’s rate arrive on WhatsApp, in English, Español or Português.</p><button class="btn btn-ghost btn-sm" data-next type="button">Next step<svg aria-hidden="true"><use href="#i-arr"/></svg></button></div>
+      </div>
+      <div class="panel" id="p2" role="tabpanel" aria-labelledby="t2" hidden>
+        <div class="panel-top"><span class="bracket">[ Step 02 / 05 ]</span><span class="tag ac">Covered 100%, up to $20</span></div>
+        <div class="panel-vis">
+          <div class="app">
+            <div class="app-bar"><span>Head mount</span><span>Any brand</span></div>
+            <div class="mount"><img class="render-mini" src="assets/headmount-render.webp" width="1140" height="1300" alt="" loading="lazy"></div>
+            <div class="row"><span class="av"><svg aria-hidden="true"><use href="#i-box"/></svg></span><span>Delivery<small>Takes at least 3 days</small></span><span class="tg">Order early</span></div>
+            <div class="row"><span class="av"><svg aria-hidden="true"><use href="#i-dollar"/></svg></span><span>Covered 100%, up to US$20<small>Added to a payout after 20 approved hours</small></span><span class="tg">Keep receipt</span></div>
+          </div>
+        </div>
+        <div class="panel-foot"><p>Order any elastic head mount that holds your phone at forehead level. Keep the receipt and we add the cost to a payout.</p><button class="btn btn-ghost btn-sm" data-next type="button">Next step<svg aria-hidden="true"><use href="#i-arr"/></svg></button></div>
+      </div>
+      <div class="panel" id="p3" role="tabpanel" aria-labelledby="t3" hidden>
+        <div class="panel-top"><span class="bracket">[ Step 03 / 05 ]</span><span class="tag">iPhone · Android</span></div>
+        <div class="panel-vis">
+          <div class="app">
+            <div class="app-bar"><span>Minute Data</span><span>Setup</span></div>
+            <div class="row"><span class="av"><svg aria-hidden="true"><use href="#i-link"/></svg></span><span>Invitation code<small>Sent to you on WhatsApp</small></span><span class="tg ok">Applied</span></div>
+            <div class="row"><span class="av"><svg aria-hidden="true"><use href="#i-camera"/></svg></span><span>Test video · 1 min<small>Recorded offline</small></span><span class="tg ok">Submitted</span></div>
+            <div class="row"><span class="av"><svg aria-hidden="true"><use href="#i-head"/></svg></span><span>Phone angle<small>Forehead level, tilted down</small></span><span class="tg">Pass</span></div>
+          </div>
+        </div>
+        <div class="panel-foot"><p>Download the app, enter your invitation code and record a 1-minute test. It helps your real clips get approved.</p><div class="stores sm"><a class="store" href="https://apps.apple.com/us/app/-/id6760918280" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-apple"/></svg><span><small>Download on the</small><b>App Store</b></span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.bakerdata.minute" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-gplay"/></svg><span><small>Get it on</small><b>Google Play</b></span></a></div></div>
+      </div>
+      <div class="panel" id="p4" role="tabpanel" aria-labelledby="t4" hidden>
+        <div class="panel-top"><span class="bracket">[ Step 04 / 05 ]</span><span class="tag">Clips of 1–30 min</span></div>
+        <div class="panel-vis">
+          <div class="app">
+            <div class="app-bar"><span>Today</span><span>3 clips</span></div>
+            <div class="row"><span class="av"><svg aria-hidden="true"><use href="#i-upload"/></svg></span><span>Kitchen prep<small>28 min · Uploaded</small></span><span class="tg">In review</span></div>
+            <div class="row"><span class="av"><svg aria-hidden="true"><use href="#i-upload"/></svg></span><span>Kitchen prep<small>30 min · Uploaded</small></span><span class="tg">In review</span></div>
+            <div class="row"><span class="av"><svg aria-hidden="true"><use href="#i-camera"/></svg></span><span>Recording<small class="tnum">00:12:40 · auto-saves</small></span><span class="tg">Live</span></div>
+            <div class="bar"><i></i></div>
+          </div>
+        </div>
+        <div class="panel-foot"><p>Press record and work as usual. Upload when you have Wi-Fi. Only real work at a commercial workplace counts.</p><button class="btn btn-ghost btn-sm" data-next type="button">Next step<svg aria-hidden="true"><use href="#i-arr"/></svg></button></div>
+      </div>
+      <div class="panel" id="p5" role="tabpanel" aria-labelledby="t5" hidden>
+        <div class="panel-top"><span class="bracket">[ Step 05 / 05 ]</span><span class="tag ok">Paid in USD</span></div>
+        <div class="panel-vis">
+          <div class="app">
+            <div class="app-bar"><span>Earnings</span><span>Example</span></div>
+            <span class="t-sm" style="color:var(--paper-ink-2)">Approved this period</span>
+            <span class="big">12.5 h</span>
+            <span class="t-sm" style="color:var(--paper-ink-2)">× your country’s hourly rate</span>
+            <div class="btnx">Payout by Wise or bank transfer<svg aria-hidden="true"><use href="#i-arr"/></svg></div>
+          </div>
+        </div>
+        <div class="panel-foot"><p>A real person reviews every clip within 3 to 5 business days. Approved hours go into the next payout.</p><a class="btn btn-primary btn-sm" href="#apply" data-to-form>Start step 01<svg aria-hidden="true"><use href="#i-arr"/></svg></a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="week" data-reveal>
+    <div class="week-copy">
+      <span class="label">Start this week</span>
+      <h3>Start earning as early as <span class="ac">the week you apply.</span></h3>
+      <p>Head mounts take at least 3 days to arrive. Set up the app while you wait, then record your first paid clips the same week.</p>
+      <a class="btn btn-primary" href="#apply" data-to-form>Check if I qualify<svg aria-hidden="true"><use href="#i-arr"/></svg></a>
+    </div>
+    <ol class="days" aria-label="Example first week">
+      <li class="on"><span class="d">Mon</span><b>Apply and order your head mount</b><i><svg aria-hidden="true"><use href="#i-chk"/></svg></i></li>
+      <li class="on"><span class="d">Tue</span><b>Install the app and send the 1-minute test</b><i><svg aria-hidden="true"><use href="#i-chk"/></svg></i></li>
+      <li class="wait"><span class="d">Wed</span><b>Head mount on its way</b></li>
+      <li class="on"><span class="d">Thu</span><b>Head mount arrives</b><i><svg aria-hidden="true"><use href="#i-chk"/></svg></i></li>
+      <li class="pay"><span class="d">Fri</span><b>Record your first paid clips</b><i>$</i></li>
+    </ol>
+  </div>
+</section>
+
+<!-- WHO QUALIFIES -->
+<section class="blk" id="qualify" aria-labelledby="q-h">
+  <div class="head-row" data-reveal>
+    <div class="head">
+      <span class="label">Who qualifies</span>
+      <h2 id="q-h">You qualify if <span class="dim">all three are true.</span></h2>
+    </div>
+    <a class="btn btn-primary" href="#apply" data-to-form>Check in 30 seconds<svg aria-hidden="true"><use href="#i-arr"/></svg></a>
+  </div>
+  <div class="qual" data-stagger>
+    <div class="card">
+      <div class="q-top"><span class="num">1 / 3</span><span class="q-ico"><svg aria-hidden="true"><use href="#i-globe"/></svg></span></div>
+      <h3>You live in one of these 20 countries</h3>
+      <ul class="chips"><li>Argentina</li><li>Belize</li><li>Bolivia</li><li>Brazil</li><li>Chile</li><li>Colombia</li><li>Costa Rica</li><li>Ecuador</li><li>El Salvador</li><li>Guatemala</li><li>Honduras</li><li>Mexico</li><li>Nicaragua</li><li>Panama</li><li>Paraguay</li><li>Peru</li><li>South Africa</li><li>Ukraine</li><li>Uruguay</li><li>Venezuela</li></ul>
+    </div>
+    <div class="card">
+      <div class="q-top"><span class="num">2 / 3</span><span class="q-ico"><svg aria-hidden="true"><use href="#i-camera"/></svg></span></div>
+      <h3>You have a compatible phone</h3>
+      <ul class="kv lg"><li><span>iPhone</span><span>12 or newer, not 16e or 17e</span></li><li><span>Google Pixel</span><span>6 or newer</span></li><li><span>Samsung Galaxy</span><span>S21 or newer</span></li></ul>
+      <p class="foot">No eligible phone? Tell us in the form and ask about the phone plan.</p>
+    </div>
+    <div class="card jobs">
+      <div class="q-top"><span class="num">3 / 3</span><span class="q-ico"><svg aria-hidden="true"><use href="#i-wrench"/></svg></span></div>
+      <h3>You work in one of these 15 job types</h3>
+      <ul class="jobs-list"><li><span><b>Commercial cleaning</b><span>Offices, hospitals, schools, malls</span></span></li><li><span><b>Restaurants and commercial kitchens</b><span>Cooking, prep, dishwashing</span></span></li><li><span><b>Food production</b><span>Bakeries, packing, processing</span></span></li><li><span><b>Hotels</b><span>Housekeeping, laundry, maintenance</span></span></li><li><span><b>Construction and renovation</b><span>Masonry, carpentry, painting, finishing</span></span></li><li><span><b>Plumbing, HVAC and electrical</b><span>Installation and repair</span></span></li><li><span><b>Vehicle service and repair</b><span>Mechanics, bodywork, tires</span></span></li><li><span><b>Warehouses and logistics</b><span>Picking, packing, loading</span></span></li><li><span><b>Manufacturing and production</b><span>Assembly lines, machine operation</span></span></li><li><span><b>Workshops and fabrication</b><span>Welding, metalwork, woodwork</span></span></li><li><span><b>Farm and field work</b><span>Planting, harvesting, sorting</span></span></li><li><span><b>Industrial laundry</b><span>Washing, folding, pressing</span></span></li><li><span><b>Event setup and teardown</b><span>Stages, furniture, lighting</span></span></li><li><span><b>Hair salons and barbershops</b><span>Cutting, styling, coloring</span></span></li><li><span><b>Retail and stores</b><span>Stocking, packing, displays</span></span></li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- PAY -->
+<section class="blk" id="pay" aria-labelledby="pay-h">
+  <div class="head-row" data-reveal>
+    <div class="head">
+      <span class="label">How you get paid</span>
+      <h2 id="pay-h">Your first payout, <span class="dim">step by step.</span></h2>
+    </div>
+    <p>A fixed rate in US dollars for every approved hour. The rate depends on your country, and we share it right after you apply.</p>
+  </div>
+  <ol class="track">
+    <li><span class="pt"></span><span class="when">Day 1</span><b>Apply</b><span class="d">2-minute form. Next steps on WhatsApp.</span></li>
+    <li><span class="pt"></span><span class="when">Day 1–2</span><b>Set up the app</b><span class="d">Install Minute Data app with the provided invitation code. Submit a 1-minute test video offline.</span></li>
+    <li><span class="pt"></span><span class="when">Day 4+</span><b>Head mount arrives</b><span class="d">At least 3 days after you order. Start recording.</span></li>
+    <li><span class="pt"></span><span class="when">3–5 days</span><b>Review</b><span class="d">A real person reviews every clip.</span></li>
+    <li><span class="pt"></span><span class="when">Payday</span><b>Payout</b><span class="d">Approved hours paid in US dollars, twice a month.</span></li>
+  </ol>
+</section>
+
+<!-- SUPPORT + TRUST -->
+<section class="blk" id="support" aria-labelledby="sup-h">
+  <div class="split">
+    <div class="stack" data-reveal>
+      <div class="head">
+        <span class="label">Dedicated support</span>
+        <h2 id="sup-h">Stuck? A real person <span class="dim">answers on WhatsApp.</span></h2>
+      </div>
+      <p class="lede">From your test video to your first payout, our support team helps you get every hour approved. In English, Español or Português.</p>
+      <ul class="rows">
+        <li><svg aria-hidden="true"><use href="#i-chk"/></svg><span><b>O’WOW Talents Inc, Palo Alto, California</b><span>A US company. See <a href="https://owowlabs.ai">owowlabs.ai</a>.</span></span></li>
+        <li><svg aria-hidden="true"><use href="#i-chk"/></svg><span><b>You never pay us anything</b><span>No fees, no deposits. Your head mount is covered up to $20.</span></span></li>
+        <li><svg aria-hidden="true"><use href="#i-chk"/></svg><span><b>Only your hands are needed</b><span>We don’t need anyone’s face or audio.</span></span></li>
+        <li><svg aria-hidden="true"><use href="#i-chk"/></svg><span><b>Your data is protected</b><span>Read our <a href="https://owowlabs.ai/privacy">privacy policy</a>.</span></span></li>
+      </ul>
+    </div>
+    <div class="stack" data-reveal>
+      <div class="wa" aria-label="Example support conversation on WhatsApp">
+        <div class="wa-head"><span class="wa-av"><svg aria-hidden="true"><use href="#i-support"/></svg></span><span><b>Minute Data Support</b><small><i></i>Online · replies in your language</small></span><span class="tag">Example</span></div>
+        <div class="chat" data-chat data-hold="4800">
+          <div class="bub" data-msg="them">Hi! Your 1-minute test video is in. Nice work.</div>
+          <div class="bub" data-msg="them">One tip: tilt the phone down a little so both hands stay in the frame.</div>
+          <div class="bub me" data-msg="me">Got it. Do I record my whole shift?</div>
+          <div class="bub" data-msg="them">Clips of 1 to 30 minutes work best. Upload when you’re on Wi-Fi.</div>
+          <div class="bub sys" data-msg="sys"><b>✓</b> Test video approved</div>
+        </div>
+        <div class="wa-foot" aria-hidden="true"><span class="wa-input">Message</span><span class="wa-send"><svg aria-hidden="true"><use href="#i-arr"/></svg></span></div>
+      </div>
+      <div class="slot"><span class="label">Real contributor · add before launch</span><q>“Quote from a real contributor, with consent, about doing the same job and getting paid to record it.”</q><p>Name · Job · Country · Payout photo (amount blurred if needed)</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="blk" id="faq" aria-labelledby="faq-h">
+  <div class="split">
+    <div class="head" data-reveal>
+      <span class="label">FAQ</span>
+      <h2 id="faq-h">Questions people ask <span class="dim">before applying.</span></h2>
+      <p class="t-3">Still unsure? Apply anyway. Our support team answers anything on WhatsApp before you record.</p>
+    </div>
+    <div class="faq" data-reveal>
+      <details open><summary>How much do I earn?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>A fixed rate in US dollars for every approved hour. The rate depends on your country, and we share it right after you apply, before you record anything.</p></details>
+      <details><summary>How do I get paid?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>Twice a month, in US dollars, by Wise or bank transfer.</p></details>
+      <details><summary>Do I need to buy a head mount?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>Yes. Order any elastic head mount that holds your phone at forehead level. It takes at least 3 days to arrive. The cost is covered 100%, up to $20, and added to a payout after your first 20 approved hours.</p></details>
+      <details><summary>Will my face or voice be recorded?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>We don’t need anyone’s face or audio. Point the camera at your hands and tools. Keep customers and screens out of the frame; clips that show them aren’t approved.</p></details>
+      <details><summary>Does my phone work?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>iPhone 12 or newer (not 16e or 17e), Google Pixel 6 or newer, or Samsung Galaxy S21 or newer. No eligible phone? Ask about the phone plan in the form.</p></details>
+      <details><summary>How long are the videos?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>Between 1 and 30 minutes each. Reviews take 3 to 5 business days.</p></details>
+      <details><summary>Can I record at home?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>No. Only real work at a commercial workplace counts. Construction work at a home under renovation is the exception.</p></details>
+      <details><summary>Do I need my employer’s permission?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>Yes. Make sure you’re allowed to record at your workplace. If you own the business, you can record yourself and your team.</p></details>
+      <details><summary>Who helps me if I get stuck?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>Our dedicated support team, on WhatsApp, in English, Español or Português. They can check your test video, your camera angle or a payout.</p></details>
+      <details><summary>What are the videos used for?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>They become training data for AI that learns how hands-on work is done. Read our <a href="https://owowlabs.ai/privacy">privacy policy</a> for the details.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CAPTAIN BAND -->
+<section class="blk" aria-labelledby="cap-h">
+  <div class="paper paper-band on-paper" data-reveal>
+    <div class="stack">
+      <span class="label">Captain program</span>
+      <h2 id="cap-h">Know people who do this work? <span class="dim">Earn on every hour they record.</span></h2>
+      <div class="row-cta"><a class="btn btn-ink" href="captain.html">See the Captain program<svg aria-hidden="true"><use href="#i-arr"/></svg></a></div>
+    </div>
+    <div class="art flow-art" aria-hidden="true">
+      <div class="fl-workers">
+        <div class="fl-w"><span class="fl-av"><svg><use href="#i-wrench"/></svg></span><span><b>Mechanic</b><small>Workshop</small></span><span class="fl-h">+6 h</span></div>
+        <div class="fl-w"><span class="fl-av"><svg><use href="#i-kitchen"/></svg></span><span><b>Cook</b><small>Restaurant</small></span><span class="fl-h">+4 h</span></div>
+        <div class="fl-w"><span class="fl-av"><svg><use href="#i-factory"/></svg></span><span><b>Operator</b><small>Factory</small></span><span class="fl-h">+8 h</span></div>
+      </div>
+      <svg class="fl-lines" viewBox="0 0 80 180" preserveAspectRatio="none">
+        <path id="fl1" d="M0 30 C40 30 40 90 80 90"/><path id="fl2" d="M0 90 L80 90"/><path id="fl3" d="M0 150 C40 150 40 90 80 90"/>
+        <circle r="2.6"><animateMotion dur="1.8s" repeatCount="indefinite"><mpath href="#fl1"/></animateMotion></circle>
+        <circle r="2.6"><animateMotion dur="1.8s" begin=".6s" repeatCount="indefinite"><mpath href="#fl2"/></animateMotion></circle>
+        <circle r="2.6"><animateMotion dur="1.8s" begin="1.2s" repeatCount="indefinite"><mpath href="#fl3"/></animateMotion></circle>
+      </svg>
+      <div class="fl-you"><span class="fl-tag">You · Captain</span><b class="tnum">18 h</b><small>approved this week, from your group</small><span class="fl-note">You earn on every hour · example</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- APPLY -->
+<section class="blk" id="apply" aria-labelledby="apply-h">
+  <div class="apply">
+    <div class="head" data-reveal>
+      <span class="label">Apply<span class="cur"></span></span>
+      <h2 id="apply-h">You already do the work. <span class="dim">Start getting paid to record it.</span></h2>
+      <p class="lede">Three quick questions tell you if you qualify. Then we send your invitation code, next steps and your country’s rate on WhatsApp.</p>
+      <ul class="rows">
+        <li><svg aria-hidden="true"><use href="#i-chk"/></svg><span><b>Instant answer</b><span>You see right away whether you qualify.</span></span></li>
+        <li><svg aria-hidden="true"><use href="#i-chk"/></svg><span><b>No fees, no experience</b><span>Keep your job. Record while you work.</span></span></li>
+        <li><svg aria-hidden="true"><use href="#i-chk"/></svg><span><b>Start this week</b><span>Your head mount arrives in 3+ days. Record as early as the week you apply.</span></span></li>
+      </ul>
+    </div>
+    <form class="form" id="b-form" data-form="contributor" novalidate>
+      <div class="form-head" data-f="head">
+        <div class="prog" aria-hidden="true"><span data-f="prog-l">Step 1 of 2</span><span class="bar"><i data-f="prog-b"></i></span></div>
+        <h3 class="form-title" data-f="title">Check if you qualify</h3>
+      </div>
+      <fieldset class="fs" data-f="s1">
+        <legend class="sr">Check if you qualify</legend>
+        <div class="field"><label for="b-country">Where do you live?</label><select class="input" id="b-country" data-f="country" name="country" required autocomplete="country-name"><option value="">Select your country</option></select></div>
+        <div class="field"><label for="b-phone">Which phone do you have?</label>
+          <select class="input" id="b-phone" data-f="phone" name="phone_model" required>
+            <option value="">Select your phone</option>
+            <optgroup label="iPhone"><option value="iphone-ok">iPhone 12, 13, 14, 15, 16 or 17</option><option value="iphone-e">iPhone 16e or 17e</option><option value="iphone-old">iPhone 11 or older</option></optgroup>
+            <optgroup label="Android"><option value="pixel-ok">Google Pixel 6 or newer</option><option value="samsung-ok">Samsung Galaxy S21 or newer</option><option value="android-other">Another Android phone</option></optgroup>
+          </select></div>
+        <div class="field"><label for="b-job">What’s your job?</label><select class="input" id="b-job" data-f="job" name="job" required><option value="">Select your job</option></select></div>
+        <div data-f="verdict" aria-live="polite"></div>
+        <button class="btn btn-primary btn-lg btn-block" type="button" data-f="next">Continue<svg aria-hidden="true"><use href="#i-arr"/></svg></button>
+      </fieldset>
+      <fieldset class="fs" data-f="s2" hidden>
+        <legend class="sr">Your contact details</legend>
+        <div class="field"><label for="b-name">Full name</label><input class="input" id="b-name" data-f="name" name="name" autocomplete="name" placeholder="Your name" required></div>
+        <div class="field"><label for="b-wa">WhatsApp number</label>
+          <div class="tel"><span class="cc" data-f="cc" aria-label="Country code">+</span><input class="input" id="b-wa" data-f="wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="300 000 0000" required></div>
+          <span class="hint">We send your invitation code and next steps here. No spam.</span></div>
+        <button type="button" class="linkbtn" data-f="ref-toggle" data-ref-toggle>I have an invite code from a Captain</button>
+        <div class="field" data-f="ref-wrap" data-ref-wrap hidden><label for="b-ref">Captain’s invite code</label><input class="input" id="b-ref" data-f="ref" data-ref name="invite_code" placeholder="e.g. CAP-4821" autocomplete="off"></div>
+        <button class="btn btn-primary btn-lg btn-block" type="submit" data-f="submit">Apply now<svg aria-hidden="true"><use href="#i-arr"/></svg></button>
+        <button type="button" class="linkbtn" data-f="back">Back to step 1</button>
+      </fieldset>
+      <div data-f="s3" hidden class="done" tabindex="-1">
+        <span class="okb"><svg aria-hidden="true"><use href="#i-chk"/></svg></span>
+        <h3>You’re in. <span class="dim">Check WhatsApp.</span></h3>
+        <p class="t-2">We’ll message you with your invitation code, your country’s rate and what to do next:</p>
+        <ol><li>Order a head mount. It takes at least 3 days to arrive, and the cost is covered 100%, up to US$20.</li><li>Install the Minute Data app with your invitation code and submit a 1-minute test video.</li><li>Record your first real clips at work, as early as this week.</li></ol>
+        <div class="stores "><a class="store" href="https://apps.apple.com/us/app/-/id6760918280" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-apple"/></svg><span><small>Download on the</small><b>App Store</b></span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.bakerdata.minute" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-gplay"/></svg><span><small>Get it on</small><b>Google Play</b></span></a></div>
+      </div>
+      <p class="formfoot" data-f="foot">Takes 2 minutes · No fees, ever · <a href="https://owowlabs.ai/terms">Terms</a> and <a href="https://owowlabs.ai/privacy">privacy</a></p>
+    </form>
+  </div>
+</section>
+</main>
+<div class="mcta"><a class="btn btn-primary btn-lg btn-block" href="#apply" data-to-form>Check if I qualify<svg aria-hidden="true"><use href="#i-arr"/></svg></a></div>
+
+<footer class="frame">
+  <div class="matrix">
+    <canvas data-matrix aria-hidden="true"></canvas>
+    <div class="over">
+      <span class="label">Start this week</span>
+      <h3>Your hands already do the work. <span class="dim">Get paid for it.</span></h3>
+      <a class="btn btn-primary" href="#apply" data-to-form>Check if I qualify<svg aria-hidden="true"><use href="#i-arr"/></svg></a>
+    </div>
+  </div>
+  <div class="foot">
+    <div><a class="logo" href="https://owowlabs.ai"><svg aria-hidden="true"><use href="#logo"/></svg>O’WOW</a><p>Extra income in US dollars for the hands-on work you already do.</p></div>
+    <div><h5>Minute Data</h5><ul><li><a href="#action">See it in action</a></li><li><a href="#how">How it works</a></li><li><a href="#qualify">Who qualifies</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+    <div><h5>Programs</h5><ul><li><a href="captain.html">Captain program</a></li><li><a href="https://owowlabs.ai/about">About O’WOW</a></li></ul></div>
+    <div><h5>Social</h5><ul><li><a href="https://www.linkedin.com/company/owow-talents/">LinkedIn</a></li><li><a href="https://x.com/OwowTalents">X</a></li></ul></div>
+  </div>
+  <div class="legal"><span>© OWOW Talents Inc · 2026</span><span><a href="https://owowlabs.ai/terms">Terms</a> · <a href="https://owowlabs.ai/privacy">Privacy</a></span><span>Palo Alto, CA</span></div>
+</footer>
+
+<script src="owow.js?v=22"></script>
+<script>
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('animateMotion').forEach(function(a){a.remove()});
+})();
+</script>
+</body>
+</html>

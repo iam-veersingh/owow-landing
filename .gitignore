@@ -1,0 +1,11 @@
+# Render output (re-create with 3d/render_loops.sh)
+3d/frames/
+3d/frames.log
+# Third-party Blender add-on and MakeHuman asset pack (download separately, see README)
+3d/vendor/
+# Python / OS / editor noise
+__pycache__/
+*.pyc
+.DS_Store
+*.blend1
+.vercel

@@ -1,0 +1,8 @@
+# Only the two pages, shared CSS/JS and assets are deployed
+3d/
+tools/
+*.bak.*
+*.bak.html
+sprite.partial.html
+globe3d.js
+README.md

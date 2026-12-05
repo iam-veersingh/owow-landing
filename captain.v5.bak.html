@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Captain Program · Grow a group, grow your income · O'WOW</title>
+<meta name="description" content="Invite individuals and businesses to record their hands-on work. Captains scale their earnings by growing their groups of contributors, paid in US dollars.">
+<meta name="theme-color" content="#111110">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Captain Program · Grow a group, grow your income · O'WOW">
+<meta property="og:description" content="Invite individuals and businesses to record their hands-on work. Captains scale their earnings by growing their groups of contributors, paid in US dollars.">
+<link rel="preload" as="image" href="assets/scene-captain.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="owow.css?v=32">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 204 204"><path d="M186.983 68.8147C192.221 66.802 198.153 69.4091 199.633 74.8225C205.268 95.4387 204.28 117.404 196.66 137.556C187.836 160.889 170.737 180.162 148.62 191.702C126.503 203.242 100.914 206.243 76.7275 200.134C52.5407 194.024 31.4466 179.23 17.4635 158.571C3.4804 137.912 -2.41445 112.831 0.901892 88.1058C4.21823 63.3807 16.514 40.7395 35.4469 24.4952C54.3798 8.25101 78.6267 -0.461016 103.569 0.018797C125.109 0.433181 145.868 7.67845 162.914 20.5719C167.389 23.9575 167.605 30.4333 163.79 34.5488C159.975 38.6643 153.577 38.8473 149.018 35.5747C135.7 26.0145 119.727 20.6562 103.178 20.3379C83.2242 19.954 63.8267 26.9236 48.6803 39.919C33.534 52.9144 23.6974 71.0274 21.0443 90.8075C18.3913 110.588 23.1072 130.652 34.2936 147.18C45.4801 163.707 62.3554 175.542 81.7048 180.43C101.054 185.318 121.526 182.917 139.219 173.685C156.913 164.453 170.592 149.034 177.651 130.367C183.505 114.885 184.467 98.065 180.541 82.1477C179.197 76.699 181.744 70.8274 186.983 68.8147Z" fill="currentColor"/><path d="M86.1381 85.1904L116.84 136.726C117.927 138.55 120.56 138.576 121.683 136.774L187.989 30.366" stroke="currentColor" stroke-width="14.8877" stroke-linecap="round" fill="none"/><path d="M41.8231 88.1436L76.0883 142.495" stroke="currentColor" stroke-width="14.8877" stroke-linecap="round"/></symbol>
+    <symbol id="i-arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chk" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></g></symbol>
+    <symbol id="i-dollar" viewBox="0 0 24 24"><path d="M12 3v18M16.5 7.5c-.9-1.2-2.5-1.8-4.5-1.8-2.5 0-4 1.2-4 3 0 4.2 8.5 2.2 8.5 6.5 0 1.9-1.7 3.2-4.5 3.2-2.2 0-3.9-.7-4.9-2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></g></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v4h-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.7"/><path d="M16 14.6c2.7-.3 5 1.2 5.5 4.6"/></g></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="3" y="7" width="13" height="10" rx="2"/><path d="M16 10.5l5-3v9l-5-3z"/></g></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></g></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9l8-5 8 5v12M9 21v-6h6v6M3 21h18"/></g></symbol>
+    <symbol id="i-head" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="15" r="6"/><rect x="8" y="3" width="8" height="5" rx="1.2"/><path d="M6.5 11.5c3.5-1.6 7.5-1.6 11 0"/><path d="M14 5.5h.01"/></g></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
+    <symbol id="i-noscreen" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M3 3l18 18"/></g></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 20h16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L4 17l3 3 5.3-5.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-2.5z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-kitchen" viewBox="0 0 24 24"><path d="M7 3v18M4.5 3v5a2.5 2.5 0 0 0 5 0V3M17 21V3c-2 1-3 3.5-3 6.5S15 13 17 13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-factory" viewBox="0 0 24 24"><path d="M3 21V11l5 3v-3l5 3v-3l5 3V4h3v17z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.8l10.2-6.8a1 1 0 0 0 0-1.6L9.6 4.4C8.9 3.9 8 4.4 8 5.2z" fill="currentColor"/></symbol>
+    <symbol id="i-apple" viewBox="0 0 24 24"><path fill="currentColor" d="M16.4 12.7c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.5-1-2.5-3.9zM14 5.6c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></symbol>
+    <symbol id="i-gplay" viewBox="0 0 24 24"><path fill="currentColor" d="M5.2 2.6c-.5.3-.8.8-.8 1.5v15.8c0 .7.3 1.2.8 1.5l9.1-9.4zM15.6 13.4l2.6 2.6-10.7 6c-.4.2-.9.3-1.3.2zM19.5 9.4l2 1.1c1 .6 1 2.3 0 2.9l-2 1.1-2.9-2.6zM7.5 2l10.7 6-2.6 2.6-9.4-8.8c.4-.1.9 0 1.3.2z"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24"><path d="M8 12.5V6a1.5 1.5 0 0 1 3 0v5M11 10.5V4.5a1.5 1.5 0 0 1 3 0V11M14 10.5V6a1.5 1.5 0 0 1 3 0v6M17 10a1.5 1.5 0 0 1 3 0v5.5A5.5 5.5 0 0 1 14.5 21h-1.2c-2 0-3.6-.9-4.7-2.5L4.9 13a1.6 1.6 0 0 1 2.5-2l.6.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-steady" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></g></symbol>
+    <symbol id="i-noface" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M9 10h.01M15 10h.01M9 15c1.7 1.2 4.3 1.2 6 0M4.5 4.5l15 15"/></g></symbol>
+    <symbol id="i-support" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13" width="4" height="6" rx="1.5"/><rect x="17" y="13" width="4" height="6" rx="1.5"/><path d="M19 19c0 1.5-1.5 2.5-4 2.5h-2"/></g></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l9.5 16.5h-19z"/><path d="M12 10v4.5M12 17.5h.01"/></g></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/></g></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></g></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 10v10h16V10M3 10l1.5-6h15L21 10M3 10a2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0 3 2.4M10 20v-5h4v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="i-smile" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 14c1.9 2 5.1 2 7 0M9 9.5h.01M15 9.5h.01"/></g></symbol>
+    <symbol id="i-ear" viewBox="0 0 24 24"><path d="M7 9a5 5 0 0 1 10 0c0 3-3 4-3 7a3 3 0 0 1-5.5 1.6M10 9a2 2 0 0 1 4 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3L5 13.5h6L10 21l8-10.5h-6z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6h10M10 12h10M10 18h10"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></g></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-mic-off" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M4 4l16 16"/></g></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M3.5 7.5L12 3l8.5 4.5v9L12 21l-8.5-4.5z"/><path d="M3.5 7.5L12 12l8.5-4.5M12 12v9"/></g></symbol>
+</svg>
+<div class="topbar" role="region" aria-label="Announcement">
+  <span class="live"><i></i>Now recruiting</span>
+  <span class="msg">[ Captain program ] · Earn in US dollars on every approved hour your group records</span>
+  <a href="contributor.html"><span class="long">Work in these jobs yourself?&nbsp;</span>Record your shift <span class="box"><svg aria-hidden="true"><use href="#i-arr"/></svg></span></a>
+</div>
+<header class="nav">
+  <div class="nav-in">
+    <a class="logo" href="https://owowlabs.ai" aria-label="O'WOW home"><svg aria-hidden="true"><use href="#logo"/></svg>O’WOW<span class="sub">Captains</span></a>
+    <nav class="nav-links" aria-label="Page sections"><a href="#why">Why Captains</a><a href="#who">Who it’s for</a><a href="#expect">Expectations</a><a href="#how">How it works</a><a href="#faq">FAQ</a></nav>
+    <div class="nav-cta"><a class="btn btn-primary btn-sm" href="#apply" data-to-form>Become a Captain<svg aria-hidden="true"><use href="#i-arr"/></svg></a></div>
+  </div>
+</header>
+
+<main class="frame">
+
+<!-- HERO -->
+<section class="blk hero v5" aria-labelledby="hero-h">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="hero-copy">
+    <div class="top">
+      <span class="label">Captain program · Paid in US dollars<span class="cur"></span></span>
+      <h1 id="hero-h">Every workshop needs a Captain. <span class="dim">Make sure it’s you.</span></h1>
+      <p class="lede">Invite individuals and businesses to participate in the filming. <b>Captains scale their earnings by growing their groups of contributors.</b></p>
+      <ul class="hero-points"><li><svg aria-hidden="true"><use href="#i-chk"/></svg>Recruit online and offline</li><li><svg aria-hidden="true"><use href="#i-chk"/></svg>Your own schedule</li><li><svg aria-hidden="true"><use href="#i-chk"/></svg>No fees, ever</li></ul>
+    </div>
+  </div>
+  <!-- Real clip: put the file in assets/clips/ and set data-video="assets/clips/captain-pitch.mp4". A play button appears. -->
+  <figure class="hero-media" data-clip data-video="">
+    <img src="assets/scene-captain.webp" width="1920" height="1200" fetchpriority="high" alt="Illustration: a Captain in an orange shirt holds up a phone head mount and explains the program to three people in a small shop with shelves and a counter.">
+    <div class="media-top"><span class="chip"><span class="live-dot"></span>Captain pitch</span><span class="chip"><svg aria-hidden="true"><use href="#i-store"/></svg>Local shop</span></div>
+    <button class="play" type="button" data-play hidden aria-label="Play the Captain pitch"><svg aria-hidden="true"><use href="#i-play"/></svg></button>
+    <figcaption class="media-cap"><span><b>One visit can bring a whole team</b><span>Show the head mount · share your link</span></span><a class="media-link" href="#how">How it works<svg aria-hidden="true"><use href="#i-arr"/></svg></a></figcaption>
+  </figure>
+  <div class="hero-form">
+    <form class="form form-hero" id="h-form" data-form="captain" novalidate data-hero-form>
+      <div class="form-head" data-f="head">
+        <div class="prog" aria-hidden="true"><span>2-minute form</span><span class="bar"><i style="width:100%"></i></span></div>
+        <h2 class="form-title">Become a Captain</h2>
+      </div>
+      <div class="fs" data-f="s1">
+        <div class="field"><label for="h-name">Full name</label><input class="input" id="h-name" data-f="name" name="name" autocomplete="name" placeholder="Your name" required></div>
+        <div class="field-row">
+          <div class="field"><label for="h-country">Country</label><select class="input" id="h-country" data-f="country" name="country" required autocomplete="country-name"><option value="">Select</option></select></div>
+          <div class="field"><label for="h-city">City</label><input class="input" id="h-city" data-f="city" name="city" autocomplete="address-level2" placeholder="Your city" required></div>
+        </div>
+        <div class="field"><label for="h-wa">WhatsApp number</label>
+          <div class="tel"><span class="cc" data-f="cc" aria-label="Country code">+</span><input class="input" id="h-wa" data-f="wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="Your number" required></div></div>
+        <div class="field"><span class="lab" id="h-hl">Hours a week you can recruit</span>
+          <div class="seg" role="radiogroup" aria-labelledby="h-hl"><input type="radio" name="hours" id="h-h1" data-f="hours" value="<5" checked><label for="h-h1">Under 5</label><input type="radio" name="hours" id="h-h2" data-f="hours" value="5-10"><label for="h-h2">5–10</label><input type="radio" name="hours" id="h-h3" data-f="hours" value="10-20"><label for="h-h3">10–20</label><input type="radio" name="hours" id="h-h4" data-f="hours" value="20+"><label for="h-h4">20+</label></div></div>
+        <button class="btn btn-primary btn-lg btn-block" type="submit" data-f="submit">Become a Captain<svg aria-hidden="true"><use href="#i-arr"/></svg></button>
+      </div>
+      <div data-f="s2" hidden class="done" tabindex="-1">
+        <span class="okb"><svg aria-hidden="true"><use href="#i-chk"/></svg></span>
+        <h3>Application sent. <span class="dim">Check WhatsApp.</span></h3>
+        <p class="t-2">Here’s what happens next:</p>
+        <ol><li>We review your application and message you on WhatsApp.</li><li>Once accepted, you get your personal link and join the Captain group right away.</li><li>Learn the winning pitch from other Captains and invite your first contributors.</li></ol>
+      </div>
+      <p class="formfoot" data-f="foot">Takes 2 minutes · No fees, ever · <a href="https://owowlabs.ai/terms">Terms</a> and <a href="https://owowlabs.ai/privacy">privacy</a></p>
+    </form>
+  </div>
+</section>
+
+<!-- WHY BECOME A CAPTAIN -->
+<section class="blk" id="why" aria-labelledby="why-h">
+  <div class="why">
+    <div class="stack" data-reveal>
+      <div class="head">
+        <span class="label">Why become a Captain</span>
+        <h2 id="why-h">A steady income <span class="dim">that grows with your group.</span></h2>
+      </div>
+      <ol class="reasons">
+        <li><span class="n">01</span><span><b>It keeps paying</b><p>You earn on every approved hour your contributors record, for as long as they keep recording. Not once per sign-up: every month.</p></span></li>
+        <li><span class="n">02</span><span><b>It adds up quickly</b><p>Each new contributor adds hours to the same monthly total. One shop owner can bring a whole team in a single conversation.</p></span></li>
+        <li><span class="n">03</span><span><b>It fits around your life</b><p>Recruit online and offline, whenever it suits you. Many Captains start with the people and places they already know.</p></span></li>
+      </ol>
+    </div>
+    <div class="why-vis hood-vis" data-hood data-reveal>
+      <div class="hood-map" role="img" aria-label="An isometric neighbourhood. Each time an invite ends in a sign-up, a route draws from you to a workshop, restaurant, factory, hotel, laundry or salon, and that place joins your group.">
+        <svg class="nb" viewBox="0 0 720 540" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><polygon class="nb-ground" points="360.0,20.0 637.1,180.0 360.0,340.0 82.9,180.0"/><line class="nb-lane" x1="431.0" y1="61.0" x2="153.9" y2="221.0"/><line class="nb-lane" x1="289.0" y1="61.0" x2="566.1" y2="221.0"/><line class="nb-lane" x1="498.6" y1="100.0" x2="221.4" y2="260.0"/><line class="nb-lane" x1="221.4" y1="100.0" x2="498.6" y2="260.0"/><line class="nb-lane" x1="566.1" y1="139.0" x2="289.0" y2="299.0"/><line class="nb-lane" x1="153.9" y1="139.0" x2="431.0" y2="299.0"/><polygon class="nb-block" points="360.0,34.0 410.2,63.0 360.0,92.0 309.8,63.0"/><polygon class="nb-block" points="292.5,73.0 342.7,102.0 292.5,131.0 242.2,102.0"/><polygon class="nb-block" points="224.9,112.0 275.1,141.0 224.9,170.0 174.7,141.0"/><polygon class="nb-block" points="157.4,151.0 207.6,180.0 157.4,209.0 107.1,180.0"/><polygon class="nb-block" points="427.5,73.0 477.8,102.0 427.5,131.0 377.3,102.0"/><polygon class="nb-block" points="360.0,112.0 410.2,141.0 360.0,170.0 309.8,141.0"/><polygon class="nb-block" points="292.5,151.0 342.7,180.0 292.5,209.0 242.2,180.0"/><polygon class="nb-block" points="224.9,190.0 275.1,219.0 224.9,248.0 174.7,219.0"/><polygon class="nb-block" points="495.1,112.0 545.3,141.0 495.1,170.0 444.9,141.0"/><polygon class="nb-block" points="427.5,151.0 477.8,180.0 427.5,209.0 377.3,180.0"/><polygon class="nb-block" points="360.0,190.0 410.2,219.0 360.0,248.0 309.8,219.0"/><polygon class="nb-block" points="292.5,229.0 342.7,258.0 292.5,287.0 242.2,258.0"/><polygon class="nb-block" points="562.6,151.0 612.9,180.0 562.6,209.0 512.4,180.0"/><polygon class="nb-block" points="495.1,190.0 545.3,219.0 495.1,248.0 444.9,219.0"/><polygon class="nb-block" points="427.5,229.0 477.8,258.0 427.5,287.0 377.3,258.0"/><polygon class="nb-block" points="360.0,268.0 410.2,297.0 360.0,326.0 309.8,297.0"/><g class="nb-b " ><polygon class="l" points="316.7,63.0 339.2,76.0 339.2,40.0 316.7,27.0"/><polygon class="r" points="382.5,51.0 339.2,76.0 339.2,40.0 382.5,15.0"/><polygon class="t" points="360.0,2.0 382.5,15.0 339.2,40.0 316.7,27.0"/></g><g class="nb-b " ><polygon class="l" points="346.1,78.0 361.7,87.0 361.7,71.0 346.1,62.0"/><polygon class="r" points="401.6,64.0 361.7,87.0 361.7,71.0 401.6,48.0"/><polygon class="t" points="386.0,39.0 401.6,48.0 361.7,71.0 346.1,62.0"/></g><g class="nb-b tg" data-target="3" data-name="Hotel"><polygon class="l" points="256.1,102.0 292.5,123.0 292.5,63.0 256.1,42.0"/><polygon class="r" points="328.8,102.0 292.5,123.0 292.5,63.0 328.8,42.0"/><polygon class="t" points="292.5,21.0 328.8,42.0 292.5,63.0 256.1,42.0"/></g><g class="nb-b tg" data-target="0" data-name="Workshop"><polygon class="l" points="391.2,102.0 427.5,123.0 427.5,93.0 391.2,72.0"/><polygon class="r" points="463.9,102.0 427.5,123.0 427.5,93.0 463.9,72.0"/><polygon class="t" points="427.5,51.0 463.9,72.0 427.5,93.0 391.2,72.0"/></g><g class="nb-b " ><polygon class="l" points="316.7,141.0 339.2,154.0 339.2,140.0 316.7,127.0"/><polygon class="r" points="382.5,129.0 339.2,154.0 339.2,140.0 382.5,115.0"/><polygon class="t" points="360.0,102.0 382.5,115.0 339.2,140.0 316.7,127.0"/></g><g class="nb-b " ><polygon class="l" points="451.8,141.0 474.3,154.0 474.3,118.0 451.8,105.0"/><polygon class="r" points="517.6,129.0 474.3,154.0 474.3,118.0 517.6,93.0"/><polygon class="t" points="495.1,80.0 517.6,93.0 474.3,118.0 451.8,105.0"/></g><g class="nb-tree"><ellipse cx="217.3" cy="128.3" rx="5" ry="2.6"/><circle cx="217.3" cy="121.30000000000001" r="5"/></g><g class="nb-b " ><polygon class="l" points="346.1,156.0 361.7,165.0 361.7,141.0 346.1,132.0"/><polygon class="r" points="401.6,142.0 361.7,165.0 361.7,141.0 401.6,118.0"/><polygon class="t" points="386.0,109.0 401.6,118.0 361.7,141.0 346.1,132.0"/></g><g class="nb-b " ><polygon class="l" points="481.2,156.0 496.8,165.0 496.8,141.0 481.2,132.0"/><polygon class="r" points="536.7,142.0 496.8,165.0 496.8,141.0 536.7,118.0"/><polygon class="t" points="521.1,109.0 536.7,118.0 496.8,141.0 481.2,132.0"/></g><g class="nb-tree"><ellipse cx="213.0" cy="134.6" rx="5" ry="2.6"/><circle cx="213.0" cy="127.6" r="5"/></g><g class="nb-tree"><ellipse cx="248.6" cy="135.4" rx="5" ry="2.6"/><circle cx="248.6" cy="128.4" r="5"/></g><g class="nb-tree"><ellipse cx="198.7" cy="138.9" rx="5" ry="2.6"/><circle cx="198.7" cy="131.9" r="5"/></g><g class="nb-tree"><ellipse cx="222.0" cy="143.0" rx="5" ry="2.6"/><circle cx="222.0" cy="136.0" r="5"/></g><g class="nb-tree"><ellipse cx="219.0" cy="149.9" rx="5" ry="2.6"/><circle cx="219.0" cy="142.9" r="5"/></g><g class="nb-b " ><polygon class="l" points="249.1,180.0 268.2,191.0 268.2,155.0 249.1,144.0"/><polygon class="r" points="311.5,166.0 268.2,191.0 268.2,155.0 311.5,130.0"/><polygon class="t" points="292.5,119.0 311.5,130.0 268.2,155.0 249.1,144.0"/></g><g class="nb-b " ><polygon class="l" points="384.2,180.0 403.3,191.0 403.3,163.0 384.2,152.0"/><polygon class="r" points="446.6,166.0 403.3,191.0 403.3,163.0 446.6,138.0"/><polygon class="t" points="427.5,127.0 446.6,138.0 403.3,163.0 384.2,152.0"/></g><g class="nb-b " ><polygon class="l" points="519.3,180.0 538.4,191.0 538.4,177.0 519.3,166.0"/><polygon class="r" points="581.7,166.0 538.4,191.0 538.4,177.0 581.7,152.0"/><polygon class="t" points="562.6,141.0 581.7,152.0 538.4,177.0 519.3,166.0"/></g><g class="nb-tree"><ellipse cx="225.5" cy="160.9" rx="5" ry="2.6"/><circle cx="225.5" cy="153.9" r="5"/></g><g class="nb-tree"><ellipse cx="162.5" cy="162.6" rx="5" ry="2.6"/><circle cx="162.5" cy="155.6" r="5"/></g><g class="nb-tree"><ellipse cx="155.5" cy="168.1" rx="5" ry="2.6"/><circle cx="155.5" cy="161.1" r="5"/></g><g class="nb-tree"><ellipse cx="141.6" cy="169.4" rx="5" ry="2.6"/><circle cx="141.6" cy="162.4" r="5"/></g><g class="nb-b " ><polygon class="l" points="275.1,193.0 294.2,204.0 294.2,180.0 275.1,169.0"/><polygon class="r" points="334.0,181.0 294.2,204.0 294.2,180.0 334.0,157.0"/><polygon class="t" points="315.0,146.0 334.0,157.0 294.2,180.0 275.1,169.0"/></g><g class="nb-b " ><polygon class="l" points="410.2,193.0 429.3,204.0 429.3,188.0 410.2,177.0"/><polygon class="r" points="469.1,181.0 429.3,204.0 429.3,188.0 469.1,165.0"/><polygon class="t" points="450.1,154.0 469.1,165.0 429.3,188.0 410.2,177.0"/></g><g class="nb-b " ><polygon class="l" points="545.3,193.0 564.4,204.0 564.4,188.0 545.3,177.0"/><polygon class="r" points="604.2,181.0 564.4,204.0 564.4,188.0 604.2,165.0"/><polygon class="t" points="585.2,154.0 604.2,165.0 564.4,188.0 545.3,177.0"/></g><g class="nb-tree"><ellipse cx="174.4" cy="171.3" rx="5" ry="2.6"/><circle cx="174.4" cy="164.3" r="5"/></g><g class="nb-tree"><ellipse cx="152.9" cy="183.3" rx="5" ry="2.6"/><circle cx="152.9" cy="176.3" r="5"/></g><g class="nb-tree"><ellipse cx="158.7" cy="185.7" rx="5" ry="2.6"/><circle cx="158.7" cy="178.7" r="5"/></g><g class="nb-tree"><ellipse cx="142.7" cy="185.9" rx="5" ry="2.6"/><circle cx="142.7" cy="178.9" r="5"/></g><g class="nb-b tg" data-target="5" data-name="Salon"><polygon class="l" points="188.5,219.0 224.9,240.0 224.9,224.0 188.5,203.0"/><polygon class="r" points="261.3,219.0 224.9,240.0 224.9,224.0 261.3,203.0"/><polygon class="t" points="224.9,182.0 261.3,203.0 224.9,224.0 188.5,203.0"/></g><g class="nb-b tg" data-target="2" data-name="Factory"><polygon class="l" points="323.6,219.0 360.0,240.0 360.0,194.0 323.6,173.0"/><polygon class="r" points="396.4,219.0 360.0,240.0 360.0,194.0 396.4,173.0"/><polygon class="t" points="360.0,152.0 396.4,173.0 360.0,194.0 323.6,173.0"/></g><g class="nb-b tg" data-target="1" data-name="Restaurant"><polygon class="l" points="458.7,219.0 495.1,240.0 495.1,218.0 458.7,197.0"/><polygon class="r" points="531.5,219.0 495.1,240.0 495.1,218.0 531.5,197.0"/><polygon class="t" points="495.1,176.0 531.5,197.0 495.1,218.0 458.7,197.0"/></g><g class="nb-b " ><polygon class="l" points="249.1,258.0 268.2,269.0 268.2,241.0 249.1,230.0"/><polygon class="r" points="311.5,244.0 268.2,269.0 268.2,241.0 311.5,216.0"/><polygon class="t" points="292.5,205.0 311.5,216.0 268.2,241.0 249.1,230.0"/></g><g class="nb-b " ><polygon class="l" points="384.2,258.0 403.3,269.0 403.3,241.0 384.2,230.0"/><polygon class="r" points="446.6,244.0 403.3,269.0 403.3,241.0 446.6,216.0"/><polygon class="t" points="427.5,205.0 446.6,216.0 403.3,241.0 384.2,230.0"/></g><g class="nb-b " ><polygon class="l" points="275.1,271.0 294.2,282.0 294.2,272.0 275.1,261.0"/><polygon class="r" points="334.0,259.0 294.2,282.0 294.2,272.0 334.0,249.0"/><polygon class="t" points="315.0,238.0 334.0,249.0 294.2,272.0 275.1,261.0"/></g><g class="nb-b " ><polygon class="l" points="410.2,271.0 429.3,282.0 429.3,266.0 410.2,255.0"/><polygon class="r" points="469.1,259.0 429.3,282.0 429.3,266.0 469.1,243.0"/><polygon class="t" points="450.1,232.0 469.1,243.0 429.3,266.0 410.2,255.0"/></g><g class="nb-b tg" data-target="4" data-name="Laundry"><polygon class="l" points="323.6,297.0 360.0,318.0 360.0,300.0 323.6,279.0"/><polygon class="r" points="396.4,297.0 360.0,318.0 360.0,300.0 396.4,279.0"/><polygon class="t" points="360.0,258.0 396.4,279.0 360.0,300.0 323.6,279.0"/></g><polyline class="nb-route" data-route="0" points="360.0,179.0 427.5,140.0 393.8,120.5"/><polyline class="nb-route" data-route="1" points="360.0,179.0 427.5,140.0 528.9,198.5"/><polyline class="nb-route" data-route="2" points="360.0,179.0 360.0,179.0 393.8,198.5"/><polyline class="nb-route" data-route="3" points="360.0,179.0 427.5,140.0 326.2,81.5"/><polyline class="nb-route" data-route="4" points="360.0,179.0 292.5,218.0 393.8,276.5"/><polyline class="nb-route" data-route="5" points="360.0,179.0 292.5,218.0 258.7,198.5"/><g class="nb-tag" data-tag="0" transform="translate(427.5 46.0)"><rect x="-44" y="-11" width="88" height="22" rx="3"/><text x="0" y="4">+1 · WORKSHOP</text><line x1="0" y1="11" x2="0" y2="24"/></g><g class="nb-tag" data-tag="1" transform="translate(495.1 171.0)"><rect x="-44" y="-11" width="88" height="22" rx="3"/><text x="0" y="4">+1 · RESTAURANT</text><line x1="0" y1="11" x2="0" y2="24"/></g><g class="nb-tag" data-tag="2" transform="translate(360.0 147.0)"><rect x="-44" y="-11" width="88" height="22" rx="3"/><text x="0" y="4">+1 · FACTORY</text><line x1="0" y1="11" x2="0" y2="24"/></g><g class="nb-tag" data-tag="3" transform="translate(292.5 16.0)"><rect x="-44" y="-11" width="88" height="22" rx="3"/><text x="0" y="4">+1 · HOTEL</text><line x1="0" y1="11" x2="0" y2="24"/></g><g class="nb-tag" data-tag="4" transform="translate(360.0 253.0)"><rect x="-44" y="-11" width="88" height="22" rx="3"/><text x="0" y="4">+1 · LAUNDRY</text><line x1="0" y1="11" x2="0" y2="24"/></g><g class="nb-tag" data-tag="5" transform="translate(224.9 177.0)"><rect x="-44" y="-11" width="88" height="22" rx="3"/><text x="0" y="4">+1 · SALON</text><line x1="0" y1="11" x2="0" y2="24"/></g><g class="nb-cap" transform="translate(360.0 180.0)"><ellipse class="pulse-e" rx="16" ry="8"/><ellipse rx="7" ry="3.5" class="sh"/><path class="pin" d="M0,0 c-8,-10 -12,-15 -12,-21 a12,12 0 0 1 24,0 c0,6 -4,11 -12,21z"/><circle cy="-21" r="4.5" class="dot"/><text x="18" y="-26">YOU</text></g></svg>
+      </div>
+      <span class="coord" style="top:0;left:0">[ YOUR GROUP · <span id="team-n" class="ac">0</span> PLACES ]</span>
+      <span class="coord" style="top:0;right:0">ILLUSTRATION</span>
+      <div class="ui hood-chat" aria-label="Example invite conversation">
+        <div class="ui-head"><span class="bracket">Invite</span><span class="tag">Example</span></div>
+        <div class="chat" data-chat data-hold="2200">
+          <div class="bub me" data-msg="me">Want to earn extra in dollars doing the same work you already do?</div>
+          <div class="bub" data-msg="them">How?</div>
+          <div class="bub me" data-msg="me">Sign up here, takes 2 min: <u>owow.link/c/your-code</u></div>
+          <div class="bub sys" data-msg="sys"><b>+1</b> joined your group</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ANGEL -->
+<section class="blk" id="angel" aria-labelledby="angel-h">
+  <div class="paper on-paper case" data-reveal>
+    <div class="stack">
+      <span class="label">Real Captain story</span>
+      <h2 id="angel-h">How Angel built <span class="dim">a steady income stream.</span></h2>
+      <p class="lede">Angel started with <span class="fill">first place visited, e.g. a local workshop</span> in <span class="fill">city</span>. One conversation turned into <span class="fill">N</span> contributors. Today Angel’s group records <span class="fill">N</span> approved hours a month, and every one of them counts.</p>
+      <blockquote class="case-q"><q><span class="fill">Angel’s own words: how the earnings added up month after month</span></q><cite>Angel · Captain since <span class="fill">month, year</span></cite></blockquote>
+      <dl class="case-facts">
+        <div><dt>Group size</dt><dd><span class="fill">N</span> contributors</dd></div>
+        <div><dt>Places recruited</dt><dd><span class="fill">N</span> businesses</dd></div>
+        <div><dt>Time per week</dt><dd><span class="fill">N</span> hours</dd></div>
+      </dl>
+    </div>
+    <div class="case-chart">
+      <div class="cc-head"><span class="label">Angel’s group · approved hours</span><span class="tag">Example data</span></div>
+      <div class="cc-bars" aria-hidden="true">
+        <div style="--v:12%"><i></i><span>M1</span></div>
+        <div style="--v:24%"><i></i><span>M2</span></div>
+        <div style="--v:38%"><i></i><span>M3</span></div>
+        <div style="--v:55%"><i></i><span>M4</span></div>
+        <div style="--v:72%"><i></i><span>M5</span></div>
+        <div style="--v:92%" class="now"><i></i><span>M6</span></div>
+      </div>
+      <p class="cc-note">Every new contributor adds to the same monthly total. Replace the example bars with Angel’s real monthly hours before launch.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CALCULATOR -->
+<section class="blk" id="calc" aria-labelledby="calc-h">
+  <div class="calc" data-reveal>
+    <div class="stack">
+      <div class="head">
+        <span class="label">Run your own numbers</span>
+        <h2 id="calc-h">Small groups <span class="dim">add up fast.</span></h2>
+      </div>
+      <p class="t-2">Move the sliders to see how many hours a group like yours could record each month. You earn on every approved one.</p>
+      <div>
+        <div class="range"><div class="range-top"><label for="people">People in your group</label><output id="o-people" for="people">10</output></div><input type="range" id="people" min="1" max="50" value="10"></div>
+        <div class="range"><div class="range-top"><label for="hours">Hours each records per week</label><output id="o-hours" for="hours">10</output></div><input type="range" id="hours" min="1" max="40" value="10"></div>
+      </div>
+    </div>
+    <div class="result" aria-live="polite">
+      <span class="label">Group hours per month</span>
+      <span class="big" id="o-total">433</span>
+      <div class="bars" id="bars" aria-hidden="true"></div>
+      <p>If every hour is approved. Your rate per hour is shared after you sign up.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHO IT'S FOR -->
+<section class="blk" id="who" aria-labelledby="who-h">
+  <div class="head-row" data-reveal>
+    <div class="head">
+      <span class="label">Who it’s for</span>
+      <h2 id="who-h">Great Captains <span class="dim">love talking to people.</span></h2>
+    </div>
+    <p>No sales experience needed. Tap the ones that sound like you.</p>
+  </div>
+  <div class="traits" data-traits data-stagger><button class="trait" type="button" aria-pressed="false"><span class="ico"><svg aria-hidden="true"><use href="#i-smile"/></svg></span><span class="tick"><svg aria-hidden="true"><use href="#i-chk"/></svg></span><b>You enjoy meeting new people</b><span>Starting a conversation with someone new feels natural.</span></button><button class="trait" type="button" aria-pressed="false"><span class="ico"><svg aria-hidden="true"><use href="#i-shield"/></svg></span><span class="tick"><svg aria-hidden="true"><use href="#i-chk"/></svg></span><b>A “no” doesn’t stop you</b><span>Not everyone says yes. You smile and move on to the next person.</span></button><button class="trait" type="button" aria-pressed="false"><span class="ico"><svg aria-hidden="true"><use href="#i-chat"/></svg></span><span class="tick"><svg aria-hidden="true"><use href="#i-chk"/></svg></span><b>You explain things simply</b><span>You can describe the program in a minute, clearly and honestly.</span></button><button class="trait" type="button" aria-pressed="false"><span class="ico"><svg aria-hidden="true"><use href="#i-ear"/></svg></span><span class="tick"><svg aria-hidden="true"><use href="#i-chk"/></svg></span><b>You listen first</b><span>You find out what people need before you pitch.</span></button><button class="trait" type="button" aria-pressed="false"><span class="ico"><svg aria-hidden="true"><use href="#i-refresh"/></svg></span><span class="tick"><svg aria-hidden="true"><use href="#i-chk"/></svg></span><b>You follow up</b><span>You check back with people who said “maybe”.</span></button><button class="trait" type="button" aria-pressed="false"><span class="ico"><svg aria-hidden="true"><use href="#i-heart"/></svg></span><span class="tick"><svg aria-hidden="true"><use href="#i-chk"/></svg></span><b>People trust you</b><span>Neighbors, shop owners and coworkers know and like you.</span></button><button class="trait" type="button" aria-pressed="false"><span class="ico"><svg aria-hidden="true"><use href="#i-bolt"/></svg></span><span class="tick"><svg aria-hidden="true"><use href="#i-chk"/></svg></span><b>You’re self-motivated</b><span>You set your own goals and keep going without a boss.</span></button><button class="trait" type="button" aria-pressed="false"><span class="ico"><svg aria-hidden="true"><use href="#i-list"/></svg></span><span class="tick"><svg aria-hidden="true"><use href="#i-chk"/></svg></span><b>You’re organized</b><span>You keep track of who you talked to and who joined.</span></button></div>
+  <div class="meter" data-reveal>
+    <b data-traits-n class="tnum">0 of 8</b>
+    <span class="bar"><i data-traits-bar></i></span>
+    <p data-traits-msg>Tap the qualities that sound like you.</p>
+    <a class="btn btn-primary" href="#apply" data-to-form>Become a Captain<svg aria-hidden="true"><use href="#i-arr"/></svg></a>
+  </div>
+</section>
+
+<!-- WHAT WE EXPECT -->
+<section class="blk" id="expect" aria-labelledby="exp-h">
+  <div class="head-row" data-reveal>
+    <div class="head">
+      <span class="label">What we expect</span>
+      <h2 id="exp-h">Simple expectations, <span class="dim">fair to everyone.</span></h2>
+    </div>
+    <p>Captains keep their groups growing. Here’s what that means in practice.</p>
+  </div>
+  <div class="rules" data-stagger>
+    <div class="rule"><span class="n">01</span><span class="big">1+</span><h3>One new contributor a month</h3><p>Bring at least one new contributor into your group every month.</p></div>
+    <div class="rule"><span class="n">02</span><span class="rule-ico"><svg aria-hidden="true"><use href="#i-support"/></svg></span><h3>Slow month? Ask for help early</h3><p>We understand there may be a bad month. If you’re struggling to bring in new contributors, reach out to the Captain support group. We’ll help.</p></div>
+    <div class="rule"><span class="n">03</span><span class="rule-ico"><svg aria-hidden="true"><use href="#i-pause"/></svg></span><h3>Short breaks are fine</h3><p>Need time off? A short break is OK. Just tell us in advance.</p></div>
+    <div class="rule warn"><span class="n">04 · Important</span><span class="rule-ico"><svg aria-hidden="true"><use href="#i-alert"/></svg></span><h3>Stay in touch</h3><p>If two months in a row pass without you asking for support or telling us about a break, all your existing earnings are removed.</p></div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="blk" id="how" aria-labelledby="how-h">
+  <div class="head-row" data-reveal>
+    <div class="head">
+      <span class="label">How it works</span>
+      <h2 id="how-h">Find, invite, share. <span class="dim">Then you earn.</span></h2>
+    </div>
+    <p>You decide when and where you recruit. Select a step to see exactly what to do and say.</p>
+  </div>
+  <div class="stepper" data-stepper data-autoplay="3600" data-reveal>
+    <div class="steps" role="tablist" aria-label="Captain steps" aria-orientation="vertical">
+      <button class="step" role="tab" id="t1" aria-controls="p1" aria-selected="true"><span class="n">01</span><span><b>Find</b><small>Recruit online and offline. Share the project with as many qualifying prospects as possible. It’s also a good way to support your neighborhood.</small></span></button>
+      <button class="step" role="tab" id="t2" aria-controls="p2" aria-selected="false"><span class="n">02</span><span><b>Invite</b><small>Ask one simple question. You don’t need to explain the technology.</small></span></button>
+      <button class="step" role="tab" id="t3" aria-controls="p3" aria-selected="false"><span class="n">03</span><span><b>Share your link</b><small>They sign up in two minutes with your personal link and join your group.</small></span></button>
+      <button class="step" role="tab" id="t4" aria-controls="p4" aria-selected="false"><span class="n">04</span><span><b>Earn as they record</b><small>Every approved hour your group records counts for you, paid twice a month.</small></span></button>
+      <button class="step" role="tab" id="t5" aria-controls="p5" aria-selected="false"><span class="n">05</span><span><b>Support group</b><small>You join the Captain group right after you’re accepted. This is where new Captains learn the winning pitch and ask questions.</small></span></button>
+    </div>
+    <div class="screen-wrap" aria-live="polite">
+      <div class="panel" id="p1" role="tabpanel" aria-labelledby="t1">
+        <div class="panel-top"><span class="bracket">[ Step 01 / 05 ]</span><span class="tag">Online and offline</span></div>
+        <div class="panel-vis">
+          <div class="app">
+            <div class="app-bar"><span>Where to recruit</span><span>This week</span></div>
+            <div class="row"><span class="av"><svg aria-hidden="true"><use href="#i-wrench"/></svg></span><span>Workshop on 5th street<small>Offline · talk to the owner first</small></span><span class="tg ok">Joined</span></div>
+            <div class="row"><span class="av"><svg aria-hidden="true"><use href="#i-globe"/></svg></span><span>Neighborhood WhatsApp group<small>Online · share your link</small></span><span class="tg">Shared</span></div>
+            <div class="row"><span class="av"><svg aria-hidden="true"><use href="#i-kitchen"/></svg></span><span>The restaurant near you<small>Offline · cooks, prep staff, cleaners</small></span><span class="tg">To visit</span></div>
+          </div>
+        </div>
+        <div class="panel-foot"><p>Owners and shift leads can bring a whole team in one visit. Every person you tell is a chance to grow your group.</p><button class="btn btn-ghost btn-sm" data-next type="button">Next step<svg aria-hidden="true"><use href="#i-arr"/></svg></button></div>
+      </div>
+      <div class="panel" id="p2" role="tabpanel" aria-labelledby="t2" hidden>
+        <div class="panel-top"><span class="bracket">[ Step 02 / 05 ]</span><span class="tag ac">Use these words</span></div>
+        <div class="panel-vis">
+          <div class="chat" data-chat data-speed="0.6">
+            <div class="bub me" id="script" data-msg="me">“Do you want to earn extra in dollars doing exactly the same work you already do?”</div>
+            <div class="bub" data-msg="them">“How does it work?”</div>
+            <div class="bub me" data-msg="me">“You wear your phone on your head while you work. They pay for every hour that gets approved.”</div>
+            <div class="bub" data-msg="them">“I’m in.”</div>
+          </div>
+        </div>
+        <div class="panel-foot"><p>Most people say yes to a simple, honest question.</p><button class="btn btn-ghost btn-sm" type="button" data-copy="script"><span data-label>Copy the question</span></button></div>
+      </div>
+      <div class="panel" id="p3" role="tabpanel" aria-labelledby="t3" hidden>
+        <div class="panel-top"><span class="bracket">[ Step 03 / 05 ]</span><span class="tag">Works on WhatsApp</span></div>
+        <div class="panel-vis">
+          <div class="app">
+            <div class="app-bar"><span>Your link</span><span>Captain</span></div>
+            <div class="fld">owow.link/c/your-code<span>Personal</span></div>
+            <div class="btnx">Share on WhatsApp<svg aria-hidden="true"><use href="#i-arr"/></svg></div>
+            <div class="row"><span class="av">JM</span><span>New sign-up<small>Joined with your link</small></span><span class="tg ok">In your group</span></div>
+          </div>
+        </div>
+        <div class="panel-foot"><p>Your link arrives on WhatsApp once you’re accepted. Whoever signs up with it joins your group.</p><button class="btn btn-ghost btn-sm" data-next type="button">Next step<svg aria-hidden="true"><use href="#i-arr"/></svg></button></div>
+      </div>
+      <div class="panel" id="p4" role="tabpanel" aria-labelledby="t4" hidden>
+        <div class="panel-top"><span class="bracket">[ Step 04 / 05 ]</span><span class="tag ok">Paid in USD</span></div>
+        <div class="panel-vis">
+          <div class="app">
+            <div class="app-bar"><span>Your group</span><span>Example</span></div>
+            <span class="t-sm" style="color:var(--paper-ink-2)">Approved hours this month</span>
+            <span class="big">186 h</span>
+            <span class="t-sm" style="color:var(--paper-ink-2)">from 9 people in your group</span>
+            <div class="bar"><i></i></div>
+          </div>
+        </div>
+        <div class="panel-foot"><p>You earn only on approved hours, never on sign-ups alone. That keeps it fair for everyone.</p><button class="btn btn-ghost btn-sm" data-next type="button">Next step<svg aria-hidden="true"><use href="#i-arr"/></svg></button></div>
+      </div>
+      <div class="panel" id="p5" role="tabpanel" aria-labelledby="t5" hidden>
+        <div class="panel-top"><span class="bracket">[ Step 05 / 05 ]</span><span class="tag ac">From day one</span></div>
+        <div class="panel-vis">
+          <div class="group">
+            <div class="group-head"><span class="wa-av"><svg aria-hidden="true"><use href="#i-users"/></svg></span><span><b>Captain group</b><small>Captains helping Captains</small></span></div>
+            <div class="chat" data-chat data-speed="0.6">
+              <div class="bub sys" data-msg="sys"><b>+1</b> You joined the Captain group</div>
+              <div class="bub" data-msg="them"><small class="who">Captain · Lead</small>Welcome! Start with the one-question pitch. It works best with shop owners.</div>
+              <div class="bub" data-msg="them"><small class="who">Captain</small>Tip: visit in the afternoon, when shops are quiet.</div>
+              <div class="bub me" data-msg="me">Thanks! Visiting two workshops tomorrow.</div>
+            </div>
+          </div>
+        </div>
+        <div class="panel-foot"><p>Ask anything, any time. Experienced Captains share the pitch that works.</p><a class="btn btn-primary btn-sm" href="#apply" data-to-form>Become a Captain<svg aria-hidden="true"><use href="#i-arr"/></svg></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHERE -->
+<section class="blk" id="where" aria-labelledby="where-h">
+  <div class="split">
+    <div class="stack" data-reveal>
+      <div class="head">
+        <span class="label">Where to find contributors</span>
+        <h2 id="where-h">Jobs we’re <span class="dim">looking for.</span></h2>
+      </div>
+      <p class="t-2">Anyone who works in one of these jobs and has a compatible phone can join your group: iPhone 12 or newer (not 16e or 17e), Google Pixel 6 or newer, or Samsung Galaxy S21 or newer.</p>
+      <div class="card" style="--pad:var(--sp-5)"><ul class="jobs-list two"><li><span><b>Commercial cleaning</b><span>Offices, hospitals, schools, malls</span></span></li><li><span><b>Restaurants and commercial kitchens</b><span>Cooking, prep, dishwashing</span></span></li><li><span><b>Food production</b><span>Bakeries, packing, processing</span></span></li><li><span><b>Hotels</b><span>Housekeeping, laundry, maintenance</span></span></li><li><span><b>Construction and renovation</b><span>Masonry, carpentry, painting, finishing</span></span></li><li><span><b>Plumbing, HVAC and electrical</b><span>Installation and repair</span></span></li><li><span><b>Vehicle service and repair</b><span>Mechanics, bodywork, tires</span></span></li><li><span><b>Warehouses and logistics</b><span>Picking, packing, loading</span></span></li><li><span><b>Manufacturing and production</b><span>Assembly lines, machine operation</span></span></li><li><span><b>Workshops and fabrication</b><span>Welding, metalwork, woodwork</span></span></li><li><span><b>Farm and field work</b><span>Planting, harvesting, sorting</span></span></li><li><span><b>Industrial laundry</b><span>Washing, folding, pressing</span></span></li><li><span><b>Event setup and teardown</b><span>Stages, furniture, lighting</span></span></li><li><span><b>Hair salons and barbershops</b><span>Cutting, styling, coloring</span></span></li><li><span><b>Retail and stores</b><span>Stocking, packing, displays</span></span></li></ul></div>
+    </div>
+    <div class="card pin-card" data-reveal>
+      <div class="panel-top"><span class="label">Why start now</span><span class="tag">Illustration</span></div>
+      <h3>Each contributor counts for one Captain. <span class="dim">Whoever gets there first.</span></h3>
+      <p>When someone signs up with a Captain’s link, their hours count for that Captain. Other Captains may already be talking to the places near you.</p>
+      <div class="items">
+        <div class="item"><span class="av"><svg aria-hidden="true"><use href="#i-wrench"/></svg></span><span><b>Workshop on 5th street</b><small>Joined with another Captain’s link</small></span><span class="tag">Taken</span></div>
+        <div class="item"><span class="av"><svg aria-hidden="true"><use href="#i-kitchen"/></svg></span><span><b>The restaurant near you</b><small>No Captain yet</small></span><span class="tag ok">Open</span></div>
+        <div class="item"><span class="av"><svg aria-hidden="true"><use href="#i-factory"/></svg></span><span><b>The factory across town</b><small>No Captain yet</small></span><span class="tag ok">Open</span></div>
+      </div>
+      <a class="btn btn-primary" href="#apply" data-to-form>Claim your area first<svg aria-hidden="true"><use href="#i-arr"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="blk" id="faq" aria-labelledby="faq-h">
+  <div class="split">
+    <div class="head" data-reveal>
+      <span class="label">FAQ</span>
+      <h2 id="faq-h">Questions <span class="dim">Captains ask.</span></h2>
+      <p class="t-3">Anything else? Apply and ask us on WhatsApp. There’s no commitment.</p>
+    </div>
+    <div class="faq" data-reveal>
+      <details open><summary>How do I earn?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>You earn on every approved hour recorded by the people who signed up with your link, for as long as they keep recording. You never earn for sign-ups alone. Rates are shared after you’re accepted.</p></details>
+      <details><summary>Where can I be a Captain?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>Anywhere. Recruit online and offline, in your neighborhood or beyond. The people you invite need a qualifying job and a compatible phone.</p></details>
+      <details><summary>What’s expected of me?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>Bring at least one new contributor a month. If you have a slow month, ask the Captain support group for help. Short breaks are fine with advance notice. If two months in a row pass without you asking for support or telling us about a break, your existing earnings are removed.</p></details>
+      <details><summary>Do I need to know people already?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>No. Captains start conversations in shops, workshops and online groups. If you enjoy talking to people, you have what it takes, and the Captain group teaches you the pitch.</p></details>
+      <details><summary>When and how am I paid?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>Twice a month, in US dollars.</p></details>
+      <details><summary>Do I have to record anything myself?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>No. Your job is to find people and invite them. If you also work in one of the accepted jobs, you can <a href="contributor.html">record too</a>.</p></details>
+      <details><summary>What do the people I invite need?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>A job in one of the accepted categories and a compatible phone: iPhone 12 or newer (not 16e or 17e), Google Pixel 6 or newer, or Samsung Galaxy S21 or newer.</p></details>
+      <details><summary>Does it cost anything?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>No. Captains and contributors never pay O’WOW anything.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTRIBUTOR BAND -->
+<section class="blk" aria-labelledby="rec-h">
+  <div class="paper paper-band on-paper" data-reveal>
+    <div class="stack">
+      <span class="label">Minute Data</span>
+      <h2 id="rec-h">Work in one of these jobs yourself? <span class="dim">Record your own shifts too.</span></h2>
+      <div class="row-cta"><a class="btn btn-ink" href="contributor.html">Record your own work<svg aria-hidden="true"><use href="#i-arr"/></svg></a></div>
+    </div>
+    <div class="art"><img class="render-mini" src="assets/headmount-render.webp" width="1140" height="1300" alt="" loading="lazy"></div>
+  </div>
+</section>
+
+<!-- APPLY -->
+<section class="blk" id="apply" aria-labelledby="apply-h">
+  <div class="apply">
+    <div class="head" data-reveal>
+      <span class="label">Become a Captain<span class="cur"></span></span>
+      <h2 id="apply-h">Every workshop will have a Captain. <span class="dim">Make sure it’s you.</span></h2>
+      <p class="lede">Fill out the 2-minute form. Once you’re accepted, you get your personal link and join the Captain group on WhatsApp.</p>
+      <ul class="rows">
+        <li><svg aria-hidden="true"><use href="#i-chk"/></svg><span><b>A support group from day one</b><span>Learn the winning pitch from other Captains.</span></span></li>
+        <li><svg aria-hidden="true"><use href="#i-chk"/></svg><span><b>No fees, no experience</b><span>If you like talking to people, you’re ready.</span></span></li>
+        <li><svg aria-hidden="true"><use href="#i-chk"/></svg><span><b>Online and offline</b><span>Recruit wherever and whenever it suits you.</span></span></li>
+      </ul>
+    </div>
+    <form class="form" id="b-form" data-form="captain" novalidate>
+      <div class="form-head" data-f="head">
+        <div class="prog" aria-hidden="true"><span>2-minute form</span><span class="bar"><i style="width:100%"></i></span></div>
+        <h3 class="form-title">Become a Captain</h3>
+      </div>
+      <div class="fs" data-f="s1">
+        <div class="field"><label for="b-name">Full name</label><input class="input" id="b-name" data-f="name" name="name" autocomplete="name" placeholder="Your name" required></div>
+        <div class="field-row">
+          <div class="field"><label for="b-country">Country</label><select class="input" id="b-country" data-f="country" name="country" required autocomplete="country-name"><option value="">Select</option></select></div>
+          <div class="field"><label for="b-city">City</label><input class="input" id="b-city" data-f="city" name="city" autocomplete="address-level2" placeholder="Your city" required></div>
+        </div>
+        <div class="field"><label for="b-wa">WhatsApp number</label>
+          <div class="tel"><span class="cc" data-f="cc" aria-label="Country code">+</span><input class="input" id="b-wa" data-f="wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="Your number" required></div></div>
+        <div class="field"><span class="lab" id="b-hl">Hours a week you can recruit</span>
+          <div class="seg" role="radiogroup" aria-labelledby="b-hl"><input type="radio" name="hours" id="b-h1" data-f="hours" value="<5" checked><label for="b-h1">Under 5</label><input type="radio" name="hours" id="b-h2" data-f="hours" value="5-10"><label for="b-h2">5–10</label><input type="radio" name="hours" id="b-h3" data-f="hours" value="10-20"><label for="b-h3">10–20</label><input type="radio" name="hours" id="b-h4" data-f="hours" value="20+"><label for="b-h4">20+</label></div></div>
+        <button class="btn btn-primary btn-lg btn-block" type="submit" data-f="submit">Become a Captain<svg aria-hidden="true"><use href="#i-arr"/></svg></button>
+      </div>
+      <div data-f="s2" hidden class="done" tabindex="-1">
+        <span class="okb"><svg aria-hidden="true"><use href="#i-chk"/></svg></span>
+        <h3>Application sent. <span class="dim">Check WhatsApp.</span></h3>
+        <p class="t-2">Here’s what happens next:</p>
+        <ol><li>We review your application and message you on WhatsApp.</li><li>Once accepted, you get your personal link and join the Captain group right away.</li><li>Learn the winning pitch from other Captains and invite your first contributors.</li></ol>
+      </div>
+      <p class="formfoot" data-f="foot">Takes 2 minutes · No fees, ever · <a href="https://owowlabs.ai/terms">Terms</a> and <a href="https://owowlabs.ai/privacy">privacy</a></p>
+    </form>
+  </div>
+</section>
+</main>
+<div class="mcta"><a class="btn btn-primary btn-lg btn-block" href="#apply" data-to-form>Become a Captain<svg aria-hidden="true"><use href="#i-arr"/></svg></a></div>
+
+<footer class="frame">
+  <div class="matrix">
+    <canvas data-matrix aria-hidden="true"></canvas>
+    <div class="over">
+      <span class="label">Start this week</span>
+      <h3>Grow your group. <span class="dim">Grow your income.</span></h3>
+      <a class="btn btn-primary" href="#apply" data-to-form>Become a Captain<svg aria-hidden="true"><use href="#i-arr"/></svg></a>
+    </div>
+  </div>
+  <div class="foot">
+    <div><a class="logo" href="https://owowlabs.ai"><svg aria-hidden="true"><use href="#logo"/></svg>O’WOW</a><p>Earn in US dollars by inviting people to record the hands-on work they already do.</p></div>
+    <div><h5>Captains</h5><ul><li><a href="#why">Why Captains</a></li><li><a href="#who">Who it’s for</a></li><li><a href="#expect">Expectations</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+    <div><h5>Programs</h5><ul><li><a href="contributor.html">Record your own work</a></li><li><a href="https://owowlabs.ai/about">About O’WOW</a></li></ul></div>
+    <div><h5>Social</h5><ul><li><a href="https://www.linkedin.com/company/owow-talents/">LinkedIn</a></li><li><a href="https://x.com/OwowTalents">X</a></li></ul></div>
+  </div>
+  <div class="legal"><span>© OWOW Talents Inc · 2026</span><span><a href="https://owowlabs.ai/terms">Terms</a> · <a href="https://owowlabs.ai/privacy">Privacy</a></span><span>Palo Alto, CA</span></div>
+</footer>
+
+<script src="owow.js?v=22"></script>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var p=$('people'),h=$('hours'),bars=$('bars');
+  for(var i=0;i<25;i++){bars.appendChild(document.createElement('i'));}
+  function calc(){
+    $('o-people').textContent=p.value;$('o-hours').textContent=h.value;
+    var total=Math.round(p.value*h.value*52/12);
+    $('o-total').textContent=total.toLocaleString('en-US');
+    var on=Math.round(Math.sqrt(total/8667)*25),kids=bars.children;
+    for(var k=0;k<kids.length;k++){kids[k].style.height=(18+k*3.2)+'%';kids[k].classList.toggle('on',k<Math.max(1,on));}
+  }
+  p.addEventListener('input',calc);h.addEventListener('input',calc);calc();
+})();
+</script>
+</body>
+</html>

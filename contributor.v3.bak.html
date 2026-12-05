@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Record Your Work · O'WOW</title>
+<meta name="description" content="Wear your phone on a head mount while you work, record your normal workday and earn extra income in US dollars for every approved hour.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+<link rel="stylesheet" href="owow.css?v=6">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 204 204"><path d="M186.983 68.8147C192.221 66.802 198.153 69.4091 199.633 74.8225C205.268 95.4387 204.28 117.404 196.66 137.556C187.836 160.889 170.737 180.162 148.62 191.702C126.503 203.242 100.914 206.243 76.7275 200.134C52.5407 194.024 31.4466 179.23 17.4635 158.571C3.4804 137.912 -2.41445 112.831 0.901892 88.1058C4.21823 63.3807 16.514 40.7395 35.4469 24.4952C54.3798 8.25101 78.6267 -0.461016 103.569 0.018797C125.109 0.433181 145.868 7.67845 162.914 20.5719C167.389 23.9575 167.605 30.4333 163.79 34.5488C159.975 38.6643 153.577 38.8473 149.018 35.5747C135.7 26.0145 119.727 20.6562 103.178 20.3379C83.2242 19.954 63.8267 26.9236 48.6803 39.919C33.534 52.9144 23.6974 71.0274 21.0443 90.8075C18.3913 110.588 23.1072 130.652 34.2936 147.18C45.4801 163.707 62.3554 175.542 81.7048 180.43C101.054 185.318 121.526 182.917 139.219 173.685C156.913 164.453 170.592 149.034 177.651 130.367C183.505 114.885 184.467 98.065 180.541 82.1477C179.197 76.699 181.744 70.8274 186.983 68.8147Z" fill="currentColor"/><path d="M86.1381 85.1904L116.84 136.726C117.927 138.55 120.56 138.576 121.683 136.774L187.989 30.366" stroke="currentColor" stroke-width="14.8877" stroke-linecap="round" fill="none"/><path d="M41.8231 88.1436L76.0883 142.495" stroke="currentColor" stroke-width="14.8877" stroke-linecap="round"/></symbol>
+    <symbol id="i-arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chk" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></g></symbol>
+    <symbol id="i-dollar" viewBox="0 0 24 24"><path d="M12 3v18M16.5 7.5c-.9-1.2-2.5-1.8-4.5-1.8-2.5 0-4 1.2-4 3 0 4.2 8.5 2.2 8.5 6.5 0 1.9-1.7 3.2-4.5 3.2-2.2 0-3.9-.7-4.9-2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></g></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v4h-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.7"/><path d="M16 14.6c2.7-.3 5 1.2 5.5 4.6"/></g></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="3" y="7" width="13" height="10" rx="2"/><path d="M16 10.5l5-3v9l-5-3z"/></g></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></g></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9l8-5 8 5v12M9 21v-6h6v6M3 21h18"/></g></symbol>
+    <symbol id="i-head" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="15" r="6"/><rect x="8" y="3" width="8" height="5" rx="1.2"/><path d="M6.5 11.5c3.5-1.6 7.5-1.6 11 0"/><path d="M14 5.5h.01"/></g></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
+    <symbol id="i-noscreen" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M3 3l18 18"/></g></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 20h16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L4 17l3 3 5.3-5.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-2.5z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-kitchen" viewBox="0 0 24 24"><path d="M7 3v18M4.5 3v5a2.5 2.5 0 0 0 5 0V3M17 21V3c-2 1-3 3.5-3 6.5S15 13 17 13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-factory" viewBox="0 0 24 24"><path d="M3 21V11l5 3v-3l5 3v-3l5 3V4h3v17z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="logo" href="https://owowlabs.ai" aria-label="O'WOW home"><svg aria-hidden="true"><use href="#logo"/></svg>O’WOW</a>
+    <nav class="nav-links" aria-label="Page sections">
+      <a href="#how">How it works</a><a href="#qualify">Who qualifies</a><a href="#pay">Pay</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="#apply">Check if I qualify<span class="arr"><svg width="16" height="16" aria-hidden="true"><use href="#i-arr"/></svg></span></a>
+  </div>
+</header>
+
+<main>
+<!-- 1 · HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="badge"><span class="dot"></span>Now accepting workers in 20 countries</span>
+      <h1>Same job. Same shift. <em>Now you also get paid to record it.</em></h1>
+      <p class="lede">Wear your phone on a head mount while you work. Record your normal workday with the <span class="hl">Minute Data</span> app and earn extra income in US dollars for every approved hour.</p>
+      <div class="row-cta">
+        <a class="btn btn-primary" href="#apply" data-hero-cta>Check if I qualify<span class="arr"><svg width="18" height="18" aria-hidden="true"><use href="#i-arr"/></svg></span></a>
+        <a class="btn btn-secondary" href="#how">See how it works</a>
+      </div>
+      <ul class="checks">
+        <li><svg aria-hidden="true"><use href="#i-chk"/></svg>2-minute form</li>
+        <li><svg aria-hidden="true"><use href="#i-chk"/></svg>Paid in US dollars, twice a month</li>
+        <li><svg aria-hidden="true"><use href="#i-chk"/></svg>Keep your current job</li>
+      </ul>
+    </div>
+
+    <div class="hero-visual">
+      <div class="art">
+        <span class="ring" aria-hidden="true"></span><span class="ring r2" aria-hidden="true"></span>
+        <img src="assets/headmount.webp" width="825" height="722" alt="A phone held in a yellow elastic head mount, ready to record from the wearer's point of view" fetchpriority="high">
+        <div class="float tr"><span class="ok-i"><svg aria-hidden="true"><use href="#i-chk"/></svg></span><span><b>Clip approved</b><small>Engine repair · 24 min</small></span></div>
+        <div class="float br"><span class="acc-i"><span class="rec-dot"></span></span><span><b>Recording</b><small>Hands and tools in frame</small></span></div>
+        <div class="float bl"><span class="acc-i"><svg aria-hidden="true"><use href="#i-dollar"/></svg></span><span><b>Paid in US dollars</b><small>Twice a month</small></span></div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="stats" aria-label="Program at a glance">
+      <div class="stat"><b data-count="20">20</b><span>countries accepting workers</span></div>
+      <div class="stat"><b data-count="2" data-suffix="×">2×</b><span>payouts every month, in USD</span></div>
+      <div class="stat"><b>3–5</b><span>business days to review a clip</span></div>
+      <div class="stat"><b data-count="20" data-prefix="US$">US$20</b><span>head mount paid back</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="tape" aria-label="Jobs that qualify"><div class="tape-track"><ul>
+  <li>Mechanics</li><li>Cooks</li><li>Electricians</li><li>Cleaners</li><li>Plumbers</li><li>Hotel staff</li><li>Warehouse crews</li><li>Barbers</li><li>Builders</li><li>Factory workers</li><li>Farm workers</li><li>Retail staff</li>
+</ul></div></div>
+
+<!-- 2 · WHY -->
+<section class="section glow" aria-labelledby="why-h">
+  <div class="wrap why-grid">
+    <div class="stack" data-reveal>
+      <div class="sec-head">
+        <span class="eyebrow">Why we pay for this</span>
+        <h2 id="why-h">Robots learn by watching <em>skilled hands.</em></h2>
+      </div>
+      <p class="lede">O’WOW trains AI for robots that will one day help in kitchens, workshops and factories. They learn from real work, seen through the worker’s own eyes. Your normal shift is exactly what they need to see.</p>
+      <ul class="rows">
+        <li><svg aria-hidden="true"><use href="#i-chk"/></svg><span><b>We record your hands and tools</b><span>The camera points at your work, not at faces. No screens, no customers.</span></span></li>
+        <li><svg aria-hidden="true"><use href="#i-chk"/></svg><span><b>You keep your job, your way</b><span>Nothing about how you work changes. The phone on your head does the recording.</span></span></li>
+        <li><svg aria-hidden="true"><use href="#i-chk"/></svg><span><b>A real person reviews every clip</b><span>Approved hours are paid, and you always see which clips were approved.</span></span></li>
+      </ul>
+    </div>
+    <div class="hero-visual" data-reveal>
+      <div class="device">
+        <div class="phone" role="img" aria-label="What the camera sees: a first-person video of gloved hands repairing an engine part">
+          <div class="screen">
+            <div class="notch"></div>
+            <svg viewBox="0 0 280 560" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true">
+              <defs>
+                <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2725"/><stop offset="1" stop-color="#161514"/></linearGradient>
+                <linearGradient id="bench" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#383533"/><stop offset="1" stop-color="#1a1918"/></linearGradient>
+                <radialGradient id="lamp" cx=".5" cy=".55" r=".6"><stop offset="0" stop-color="#FFB21A" stop-opacity=".22"/><stop offset="1" stop-color="#FFB21A" stop-opacity="0"/></radialGradient>
+              </defs>
+              <rect width="280" height="560" fill="url(#wall)"/>
+              <g stroke="#fff" stroke-opacity=".07"><path d="M0 120h280M0 180h280M40 60v200M120 60v200M200 60v200"/></g>
+              <rect x="24" y="96" width="70" height="40" rx="4" fill="#fff" fill-opacity=".05"/>
+              <rect x="196" y="84" width="54" height="64" rx="4" fill="#fff" fill-opacity=".04"/>
+              <polygon points="0,290 280,270 280,560 0,560" fill="url(#bench)"/>
+              <path d="M0 290 L280 270" stroke="#fff" stroke-opacity=".16"/>
+              <ellipse cx="140" cy="380" rx="150" ry="120" fill="url(#lamp)"/>
+              <g transform="translate(140 372)">
+                <circle r="56" fill="#2c2c2c" stroke="#9a9a9a" stroke-width="3"/>
+                <circle r="22" fill="#181818" stroke="#bdbdbd" stroke-width="3"/>
+                <g fill="#d6d6d6"><circle cx="0" cy="-40" r="5"/><circle cx="38" cy="-12" r="5"/><circle cx="24" cy="33" r="5"/><circle cx="-24" cy="33" r="5"/><circle cx="-38" cy="-12" r="5"/></g>
+              </g>
+              <path d="M-10 560 L70 420" stroke="#474b52" stroke-width="58" stroke-linecap="round"/>
+              <path d="M70 420 L96 392" stroke="#585e66" stroke-width="40" stroke-linecap="round"/>
+              <path d="M300 560 L214 432" stroke="#474b52" stroke-width="58" stroke-linecap="round"/>
+              <path d="M214 432 L190 404" stroke="#585e66" stroke-width="40" stroke-linecap="round"/>
+              <path d="M190 404 L170 346" stroke="#cfcfcf" stroke-width="9" stroke-linecap="round"/>
+              <circle cx="166" cy="336" r="12" fill="none" stroke="#cfcfcf" stroke-width="7"/>
+              <g stroke="#FFB21A" stroke-width="2.5" fill="none" stroke-linecap="round"><path d="M30 230v-22h22M250 230v-22h-22M30 500v22h22M250 500v22h-22"/></g>
+            </svg>
+            <div class="hud top"><span class="chip-dark"><span class="rec-dot"></span>REC <span class="tnum" id="rec-t">00:24:16</span></span><span class="chip-dark">Minute Data</span></div>
+            <div class="hud bottom"><span class="chip-dark"><svg width="12" height="12" aria-hidden="true"><use href="#i-chk"/></svg>Hands and tools in frame</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · HOW IT WORKS -->
+<section class="section tint" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <span class="eyebrow">How it works</span>
+      <h2 id="how-h">Five simple steps. <em>None of them hard.</em></h2>
+      <p class="lede">From the form to your first payout. Select a step to see what happens.</p>
+    </div>
+    <div class="stepper" data-stepper data-reveal>
+      <div class="steps" role="tablist" aria-label="Steps to start earning" aria-orientation="vertical">
+        <button class="step" role="tab" id="t1" aria-controls="p1" aria-selected="true"><span class="num">1</span><span><b>Fill out the form</b><small>Your country, phone and job. You see right away if you qualify.</small></span><span class="tag">2 min</span></button>
+        <button class="step" role="tab" id="t2" aria-controls="p2" aria-selected="false"><span class="num">2</span><span><b>Get a head mount</b><small>An elastic strap that holds your phone at forehead level.</small></span><span class="tag">1 day</span></button>
+        <button class="step" role="tab" id="t3" aria-controls="p3" aria-selected="false"><span class="num">3</span><span><b>Install Minute Data</b><small>Free app. Record a 30-second test video to check your setup.</small></span><span class="tag">5 min</span></button>
+        <button class="step" role="tab" id="t4" aria-controls="p4" aria-selected="false"><span class="num">4</span><span><b>Record your real work</b><small>Upload clips of 1 to 30 minutes while you do your normal job.</small></span><span class="tag">Your shift</span></button>
+        <button class="step" role="tab" id="t5" aria-controls="p5" aria-selected="false"><span class="num">5</span><span><b>Get reviewed and paid</b><small>Each clip is reviewed, then approved hours are paid in USD.</small></span><span class="tag">3–5 days</span></button>
+      </div>
+
+      <div class="stage" aria-live="polite">
+        <div class="panel" id="p1" role="tabpanel" aria-labelledby="t1">
+          <div class="panel-top"><span class="tag">Step 1 of 5</span><span class="tag">2 minutes</span></div>
+          <div class="panel-vis">
+            <div class="card inner">
+              <div class="prog"><span>Step 1 of 2</span><span class="bar"><i></i></span></div>
+              <div class="mini-field">Colombia<span>Country</span></div>
+              <div class="mini-field">iPhone 13<span>Phone</span></div>
+              <div class="mini-field">Vehicle service and repair<span>Job</span></div>
+              <div class="verdict ok"><svg aria-hidden="true"><use href="#i-chk"/></svg><span><b>You qualify</b>Add your name and WhatsApp to finish.</span></div>
+            </div>
+          </div>
+          <div class="panel-foot"><p>You see right away if you qualify. Next steps arrive on WhatsApp, in English, Español or Português.</p><button class="btn btn-secondary btn-sm" data-next type="button">Next step</button></div>
+        </div>
+
+        <div class="panel" id="p2" role="tabpanel" aria-labelledby="t2" hidden>
+          <div class="panel-top"><span class="tag">Step 2 of 5</span><span class="tag ok">Reimbursed up to US$20</span></div>
+          <div class="panel-vis">
+            <svg viewBox="0 0 240 220" role="img" aria-label="A person wearing an elastic head strap with a phone at forehead level">
+              <path d="M40 220 C 50 170, 90 160, 120 160 C 150 160, 190 170, 200 220" fill="#1f1f1f" stroke="#fff" stroke-opacity=".2"/>
+              <ellipse cx="120" cy="100" rx="52" ry="62" fill="#242424" stroke="#fff" stroke-opacity=".3"/>
+              <path d="M68 84 Q120 66 172 84" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" stroke-opacity=".85"/>
+              <rect x="96" y="52" width="48" height="30" rx="6" fill="#0b0b0b" stroke="#fff" stroke-width="2"/>
+              <circle cx="132" cy="62" r="4" fill="#fff"/>
+              <path d="M120 82 L120 200" stroke="#6EE7A0" stroke-dasharray="3 5" stroke-opacity=".7"/>
+              <path d="M144 67 L196 46" stroke="#fff" stroke-opacity=".35"/>
+              <text x="150" y="38" fill="#fff" fill-opacity=".7" font-size="12" font-family="Inter, sans-serif">Forehead level</text>
+            </svg>
+          </div>
+          <div class="panel-foot"><p>Any elastic head strap that fits your phone works. Buy one locally and keep the receipt. We pay you back up to US$20 after your first 20 approved hours.</p><button class="btn btn-secondary btn-sm" data-next type="button">Next step</button></div>
+        </div>
+
+        <div class="panel" id="p3" role="tabpanel" aria-labelledby="t3" hidden>
+          <div class="panel-top"><span class="tag">Step 3 of 5</span><span class="tag">iPhone and Android</span></div>
+          <div class="panel-vis">
+            <div class="items">
+              <div class="item lead"><span class="av"><svg aria-hidden="true"><use href="#logo"/></svg></span><span><b>Minute Data</b><small>by O’WOW · Free</small></span><span class="tag">Installed</span></div>
+              <div class="item"><span class="av"><svg aria-hidden="true"><use href="#i-camera"/></svg></span><span><b>Test video · 30 s</b><small>Angle, light and framing checked</small></span><span class="tag ok"><svg aria-hidden="true"><use href="#i-chk"/></svg>Looks good</span></div>
+            </div>
+          </div>
+          <div class="panel-foot"><p>The test video takes 30 seconds, and it means your real recordings are more likely to be approved.</p><button class="btn btn-secondary btn-sm" data-next type="button">Next step</button></div>
+        </div>
+
+        <div class="panel" id="p4" role="tabpanel" aria-labelledby="t4" hidden>
+          <div class="panel-top"><span class="tag">Step 4 of 5</span><span class="tag">Clips of 1 to 30 min</span></div>
+          <div class="panel-vis">
+            <div class="items">
+              <div class="item"><span class="av"><svg aria-hidden="true"><use href="#i-upload"/></svg></span><span><b>Kitchen prep</b><small>Uploaded · 28 min</small></span><span class="tag">In review</span></div>
+              <div class="item"><span class="av"><svg aria-hidden="true"><use href="#i-upload"/></svg></span><span><b>Kitchen prep</b><small>Uploaded · 30 min</small></span><span class="tag">In review</span></div>
+              <div class="item dashed"><span class="av"><span class="rec-dot"></span></span><span><b>Recording</b><small class="tnum">00:12:40</small></span><span class="tag">Auto-saves</span></div>
+            </div>
+          </div>
+          <div class="panel-foot"><p>Press record and do your job as usual. Upload when you have Wi-Fi. Only real work at a commercial workplace counts.</p><button class="btn btn-secondary btn-sm" data-next type="button">Next step</button></div>
+        </div>
+
+        <div class="panel" id="p5" role="tabpanel" aria-labelledby="t5" hidden>
+          <div class="panel-top"><span class="tag">Step 5 of 5</span><span class="tag ok">Paid in USD</span></div>
+          <div class="panel-vis">
+            <div class="card inner">
+              <div class="panel-top"><span class="text-sm text-3">Approved this period</span><span class="tag">Example</span></div>
+              <span class="num-fig">12.5 h</span>
+              <span class="text-sm text-2">× your country’s hourly rate, paid in US dollars</span>
+              <div class="panel-top text-sm"><span>Wise or bank transfer</span><span class="text-3">Twice a month</span></div>
+            </div>
+          </div>
+          <div class="panel-foot"><p>A person reviews every clip within 3 to 5 business days. Approved hours go into your next payout.</p><a class="btn btn-primary btn-sm" href="#apply">Start step 1<span class="arr"><svg width="16" height="16" aria-hidden="true"><use href="#i-arr"/></svg></span></a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · QUALIFY -->
+<section class="section hivis" id="qualify" aria-labelledby="q-h">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <span class="eyebrow">Who qualifies</span>
+      <h2 id="q-h">You qualify if <em>all three are true.</em></h2>
+    </div>
+    <div class="grid g3" data-reveal-stagger>
+      <div class="card">
+        <span class="num">1</span><h3>You live in one of these countries</h3>
+        <p class="country-list">Argentina · Belize · Bolivia · Brazil · Chile · Colombia · Costa Rica · Ecuador · El Salvador · Guatemala · Honduras · Mexico · Nicaragua · Panama · Paraguay · Peru · South Africa · Ukraine · Uruguay · Venezuela</p>
+      </div>
+      <div class="card">
+        <span class="num">2</span><h3>You have a compatible phone</h3>
+        <ul class="q-list">
+          <li><span>iPhone</span><span>12 or newer, not 16e or 17e</span></li>
+          <li><span>Google Pixel</span><span>6 or newer</span></li>
+          <li><span>Samsung Galaxy</span><span>S21 or newer</span></li>
+        </ul>
+        <p>No eligible phone? Tell us in the form and ask about the phone plan.</p>
+      </div>
+      <div class="card">
+        <span class="num">3</span><h3>You work in one of these jobs</h3>
+        <ul class="chips">
+          <li>Commercial cleaning</li><li>Restaurants and kitchens</li><li>Food production</li><li>Hotels</li><li>Construction and renovation</li><li>Plumbing, HVAC, electrical</li><li>Vehicle service and repair</li><li>Warehouses and logistics</li><li>Manufacturing</li><li>Workshops and fabrication</li><li>Farm and field work</li><li>Industrial laundry</li><li>Event setup</li><li>Hair salons and barbershops</li><li>Retail and stores</li>
+        </ul>
+      </div>
+    </div>
+    <div class="row-cta after-cta"><a class="btn btn-primary" href="#apply">Check if I qualify<span class="arr"><svg width="18" height="18" aria-hidden="true"><use href="#i-arr"/></svg></span></a><span class="text-sm text-3">The form tells you in 30 seconds.</span></div>
+  </div>
+</section>
+
+<!-- 5 · HABITS -->
+<section class="section glow" aria-labelledby="hab-h">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <span class="eyebrow">What gets approved</span>
+      <h2 id="hab-h">Four habits that get <em>more hours approved.</em></h2>
+      <p class="lede">You’re paid only for approved hours, so these matter. Make sure you’re allowed to record at your workplace before you start.</p>
+    </div>
+    <div class="grid g4" data-reveal-stagger>
+      <div class="card"><div class="viz"><svg aria-hidden="true"><use href="#i-head"/></svg></div><h4>Phone at forehead level</h4><p>Tilted down a little so your hands are always in the shot.</p></div>
+      <div class="card"><div class="viz"><svg aria-hidden="true"><use href="#i-sun"/></svg></div><h4>Good lighting</h4><p>Work where your hands and tools are clearly visible.</p></div>
+      <div class="card"><div class="viz"><svg aria-hidden="true"><use href="#i-building"/></svg></div><h4>Real work only</h4><p>Your normal tasks at a commercial workplace, not at home.</p></div>
+      <div class="card"><div class="viz"><svg aria-hidden="true"><use href="#i-noscreen"/></svg></div><h4>No screens</h4><p>Keep computer and phone screens out of the frame.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · PAY -->
+<section class="section tint" id="pay" aria-labelledby="pay-h">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <span class="eyebrow">How you get paid</span>
+      <h2 id="pay-h">Your first payout, <em>step by step.</em></h2>
+      <p class="lede">You earn a fixed rate for every approved hour. The rate depends on your country, and we share it right after you apply.</p>
+    </div>
+    <ol class="tl">
+      <li><span class="tag">Day 1</span><b>Apply</b><span class="d">2-minute form. Next steps on WhatsApp.</span></li>
+      <li><span class="tag">Day 2</span><b>Test video</b><span class="d">Install Minute Data and send 30 seconds.</span></li>
+      <li><span class="tag">Day 3+</span><b>Record work</b><span class="d">Upload clips of 1 to 30 minutes.</span></li>
+      <li><span class="tag">3–5 days</span><b>Review</b><span class="d">A person reviews every clip.</span></li>
+      <li><span class="tag">Payday</span><b>Payout</b><span class="d">Approved hours paid in US dollars.</span></li>
+    </ol>
+    <div class="grid g3" data-reveal-stagger>
+      <div class="card"><span class="tile"><svg aria-hidden="true"><use href="#i-dollar"/></svg></span><h4>US dollars, every time</h4><p>Approved hours × your country’s rate. No sign-up fees, ever.</p></div>
+      <div class="card"><span class="tile"><svg aria-hidden="true"><use href="#i-cal"/></svg></span><h4>Paid twice a month</h4><p>By Wise or bank transfer. You choose when you set up payouts.</p></div>
+      <div class="card"><span class="tile"><svg aria-hidden="true"><use href="#i-refresh"/></svg></span><h4>Head mount paid back</h4><p>Up to US$20, added to your payout after 20 approved hours.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · TRUST -->
+<section class="section glow" aria-labelledby="trust-h">
+  <div class="wrap split">
+    <div class="sec-head" data-reveal>
+      <span class="eyebrow">Is this real?</span>
+      <h2 id="trust-h">Yes. Here’s who we are <em>and what we record.</em></h2>
+    </div>
+    <div class="stack" data-reveal>
+      <div class="card">
+        <ul class="rows">
+          <li><svg aria-hidden="true"><use href="#i-chk"/></svg><span><b>O’WOW Talents Inc, Palo Alto, California</b><span>A data company for physical AI. Learn more at <a href="https://owowlabs.ai">owowlabs.ai</a>.</span></span></li>
+          <li><svg aria-hidden="true"><use href="#i-chk"/></svg><span><b>You never pay us anything</b><span>No fees and no deposits. The only cost is a head strap, which we pay back.</span></span></li>
+          <li><svg aria-hidden="true"><use href="#i-chk"/></svg><span><b>We record hands, tools and materials</b><span>Not your face, not screens, not customers.</span></span></li>
+          <li><svg aria-hidden="true"><use href="#i-chk"/></svg><span><b>Used only to train AI models</b><span>Read our <a href="https://owowlabs.ai/privacy">privacy policy</a>.</span></span></li>
+        </ul>
+      </div>
+      <div class="slot"><span class="eyebrow">Real contributor · add before launch</span><q>“Quote from a real contributor, with consent, about doing the same job and getting paid to record it.”</q><p>Name · Job · Country · Photo of the payout (amount blurred if needed)</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 · FAQ -->
+<section class="section" id="faq" aria-labelledby="faq-h">
+  <div class="wrap split">
+    <div class="sec-head" data-reveal>
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faq-h">Questions people ask <em>before applying.</em></h2>
+      <p class="text-2">Still unsure? Apply anyway. You can ask us anything on WhatsApp before you record.</p>
+    </div>
+    <div class="faq" data-reveal>
+      <details open><summary>How much do I earn?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>You earn a fixed rate in US dollars for every approved hour. The rate depends on your country, and we share it right after you apply, before you record anything.</p></details>
+      <details><summary>How do I get paid?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>Twice a month, by Wise or bank transfer.</p></details>
+      <details><summary>Do I need to change how I work?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>No. Keep doing your job the way you always do. The phone on your head does the recording.</p></details>
+      <details><summary>Does my phone work?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>iPhone 12 or newer (not 16e or 17e), Google Pixel 6 or newer, or Samsung Galaxy S21 or newer. No eligible phone? Ask about the phone plan in the form.</p></details>
+      <details><summary>How long are the videos?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>Between 1 and 30 minutes each. Reviews take 3 to 5 business days.</p></details>
+      <details><summary>Can I record at home?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>No. Only real work at a commercial workplace counts. Construction work at a home under renovation is the exception.</p></details>
+      <details><summary>Will my face or customers be recorded?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>The phone points at your hands and tools, so your face isn’t in the video. Keep customers and screens out of the frame; clips that show them aren’t approved.</p></details>
+      <details><summary>Do I need my employer’s permission?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>Yes. Make sure you’re allowed to record at your workplace. If you own the business, you can record yourself and your team.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 9 · CROSS-LINK -->
+<section class="section" aria-label="Captain program">
+  <div class="wrap">
+    <div class="inverse band" data-reveal>
+      <img class="band-art" src="assets/team.webp" width="1316" height="792" alt="" loading="lazy">
+      <div><h3>Know people who work in these jobs?</h3><p>Become a Captain. Invite them to record, and earn on every approved hour they record.</p></div>
+      <a class="btn btn-inverse btn-sm" href="captain.html">See the Captain program<span class="arr"><svg width="16" height="16" aria-hidden="true"><use href="#i-arr"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 10 · APPLY -->
+<section class="section" id="apply" aria-labelledby="apply-h">
+  <div class="wrap apply">
+    <div class="sec-head" data-reveal>
+      <span class="eyebrow">Apply</span>
+      <h2 id="apply-h">You already do the work. <em>Start getting paid to record it.</em></h2>
+      <p class="lede">Answer three quick questions to see if you qualify. Then we send your next steps and your country’s rate on WhatsApp.</p>
+      <ul class="checks col">
+        <li><svg aria-hidden="true"><use href="#i-chk"/></svg>Instant answer on whether you qualify</li>
+        <li><svg aria-hidden="true"><use href="#i-chk"/></svg>No fees, no experience needed</li>
+        <li><svg aria-hidden="true"><use href="#i-chk"/></svg>Details in English, Español or Português</li>
+      </ul>
+    </div>
+
+    <form class="form" id="cform" novalidate data-reveal>
+      <div class="form-head" id="fhead">
+        <div class="prog" aria-hidden="true"><span id="prog-l">Step 1 of 2</span><span class="bar"><i id="prog-b"></i></span></div>
+        <h3 id="ftitle">Check if you qualify</h3>
+      </div>
+
+      <fieldset class="fs" id="s1">
+        <legend class="sr">Check if you qualify</legend>
+        <div class="field"><label for="country">Where do you live?</label>
+          <select class="input" id="country" name="country" required autocomplete="country-name"><option value="">Select your country</option></select></div>
+        <div class="field"><label for="phone">Which phone do you have?</label>
+          <select class="input" id="phone" name="phone_model" required>
+            <option value="">Select your phone</option>
+            <optgroup label="iPhone">
+              <option value="iphone-ok">iPhone 12, 13, 14, 15, 16 or 17</option>
+              <option value="iphone-e">iPhone 16e or 17e</option>
+              <option value="iphone-old">iPhone 11 or older</option>
+            </optgroup>
+            <optgroup label="Android">
+              <option value="pixel-ok">Google Pixel 6 or newer</option>
+              <option value="samsung-ok">Samsung Galaxy S21 or newer</option>
+              <option value="android-other">Another Android phone</option>
+            </optgroup>
+          </select></div>
+        <div class="field"><label for="job">What’s your job?</label>
+          <select class="input" id="job" name="job" required><option value="">Select your job</option></select></div>
+        <div id="verdict" aria-live="polite"></div>
+        <button class="btn btn-primary btn-block" type="button" id="next1">Continue<span class="arr"><svg width="18" height="18" aria-hidden="true"><use href="#i-arr"/></svg></span></button>
+      </fieldset>
+
+      <fieldset class="fs" id="s2" hidden>
+        <legend class="sr">Your contact details</legend>
+        <div class="field"><label for="name">Full name</label><input class="input" id="name" name="name" autocomplete="name" placeholder="Your name" required></div>
+        <div class="field"><label for="wa">WhatsApp number</label>
+          <div class="tel"><span class="cc" id="cc" aria-label="Country code">+</span><input class="input" id="wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="300 000 0000" required></div>
+          <span class="hint">We send your next steps and rate here. No spam.</span></div>
+        <button type="button" class="linkbtn" data-ref-toggle id="reftoggle">I have an invite code from a Captain</button>
+        <div class="field" data-ref-wrap hidden id="refwrap"><label for="ref">Invite code</label><input class="input" id="ref" name="invite_code" data-ref placeholder="e.g. CAP-4821" autocomplete="off"></div>
+        <button class="btn btn-primary btn-block" type="submit" id="submit1">Apply now<span class="arr"><svg width="18" height="18" aria-hidden="true"><use href="#i-arr"/></svg></span></button>
+        <button type="button" class="linkbtn" id="back1">Back to step 1</button>
+      </fieldset>
+
+      <div id="s3" hidden class="done" tabindex="-1">
+        <span class="ok-big"><svg aria-hidden="true"><use href="#i-chk"/></svg></span>
+        <h3>You’re in. <em>Check WhatsApp.</em></h3>
+        <p class="text-2">We’ll message you with your country’s rate and what to do next:</p>
+        <ol><li>Get a head mount (we pay you back up to US$20)</li><li>Install Minute Data and send a 30-second test video</li><li>Record your first real clip at work</li></ol>
+        <div class="row-cta"><a class="btn btn-secondary btn-sm" href="#">App Store</a><a class="btn btn-secondary btn-sm" href="#">Google Play</a></div>
+      </div>
+
+      <p class="formfoot" id="foot">Takes 2 minutes. By applying you agree to our <a href="https://owowlabs.ai/terms">terms</a> and <a href="https://owowlabs.ai/privacy">privacy policy</a>.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<div class="mcta"><a class="btn btn-primary btn-block" href="#apply">Check if I qualify<span class="arr"><svg width="18" height="18" aria-hidden="true"><use href="#i-arr"/></svg></span></a></div>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="stack"><a class="logo" href="https://owowlabs.ai"><svg aria-hidden="true"><use href="#logo"/></svg>O’WOW</a><h3>Teaching machines to see the world, <em>one shift at a time.</em></h3></div>
+      <div><h5>Links</h5><ul><li><a href="https://owowlabs.ai/about">About</a></li><li><a href="captain.html">Captain program</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+      <div><h5>Social</h5><ul><li><a href="https://www.linkedin.com/company/owow-talents/">LinkedIn</a></li><li><a href="https://x.com/OwowTalents">X</a></li></ul></div>
+    </div>
+    <div class="legal"><span>© OWOW Talents Inc · 2026</span><span><a href="https://owowlabs.ai/terms">Terms</a> · <a href="https://owowlabs.ai/privacy">Privacy</a></span><span>Palo Alto, CA</span></div>
+  </div>
+</footer>
+
+<script src="owow.js?v=6"></script>
+<script>
+(function(){
+  var COUNTRIES=[["Argentina","+54"],["Belize","+501"],["Bolivia","+591"],["Brazil","+55"],["Chile","+56"],["Colombia","+57"],["Costa Rica","+506"],["Ecuador","+593"],["El Salvador","+503"],["Guatemala","+502"],["Honduras","+504"],["Mexico","+52"],["Nicaragua","+505"],["Panama","+507"],["Paraguay","+595"],["Peru","+51"],["South Africa","+27"],["Ukraine","+380"],["Uruguay","+598"],["Venezuela","+58"]];
+  var JOBS=["Commercial cleaning","Restaurants and commercial kitchens","Food production","Hotels","Construction and renovation","Plumbing, HVAC and electrical","Vehicle service and repair","Warehouses and logistics","Manufacturing and production","Workshops and fabrication","Farm and field work","Industrial laundry","Event setup and teardown","Hair salons and barbershops","Retail and stores"];
+  var OK_PHONES=["iphone-ok","pixel-ok","samsung-ok"];
+  var $=function(id){return document.getElementById(id)};
+  var c=$('country'), p=$('phone'), j=$('job');
+  function opt(sel,v,t,cc){var o=document.createElement('option');o.value=v;o.textContent=t;if(cc)o.dataset.cc=cc;sel.appendChild(o);}
+  COUNTRIES.forEach(function(x){opt(c,x[0],x[0],x[1])}); opt(c,"other","Another country");
+  JOBS.forEach(function(x){opt(j,x,x)}); opt(j,"other","None of these");
+
+  function verdict(){
+    var v=$('verdict');
+    if(!c.value||!p.value||!j.value){v.innerHTML='';return;}
+    var cOk=c.value!=="other", jOk=j.value!=="other", pOk=OK_PHONES.indexOf(p.value)>-1;
+    var ok='<div class="verdict ok"><svg aria-hidden="true"><use href="#i-chk"/></svg><span><b>Great news, you qualify.</b>One more step: tell us where to send your rate.</span></div>';
+    var no=function(t,d){return '<div class="verdict no"><svg aria-hidden="true"><use href="#i-info"/></svg><span><b>'+t+'</b>'+d+'</span></div>'};
+    v.innerHTML = (cOk&&jOk&&pOk) ? ok
+      : (cOk&&jOk) ? no('Your phone isn’t supported yet.','You can still apply. We’ll tell you about the phone plan on WhatsApp.')
+      : no('We’re not in your '+(!cOk?'country':'job type')+' yet.','Leave your details and we’ll message you when we are.');
+  }
+  [c,p,j].forEach(function(el){el.addEventListener('change',function(){owow.mark(el,false);verdict();});});
+  c.addEventListener('change',function(){var o=c.selectedOptions[0];$('cc').textContent=(o&&o.dataset.cc)||'+';});
+
+  function go(step){
+    $('s1').hidden=step!==1; $('s2').hidden=step!==2; $('s3').hidden=step!==3;
+    $('fhead').hidden=step===3; $('foot').hidden=step===3;
+    $('prog-l').textContent='Step '+step+' of 2';
+    $('prog-b').style.width=step===1?'50%':'100%';
+    $('ftitle').textContent=step===1?'Check if you qualify':'Where should we send your rate?';
+  }
+  $('next1').addEventListener('click',function(){
+    var first=null;
+    [[c,'Choose your country'],[p,'Choose your phone'],[j,'Choose your job']].forEach(function(x){if(owow.mark(x[0],!x[0].value,x[1])&&!first)first=x[0];});
+    if(first){first.focus();return;}
+    go(2); $('name').focus();
+  });
+  $('back1').addEventListener('click',function(){go(1);c.focus();});
+  $('reftoggle').addEventListener('click',function(){$('refwrap').hidden=false;this.hidden=true;$('ref').focus();});
+  ['name','wa'].forEach(function(id){$(id).addEventListener('input',function(){owow.mark(this,false)});});
+
+  $('cform').addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=$('name'), w=$('wa'), first=null;
+    if(owow.mark(n,!n.value.trim(),'Enter your name'))first=first||n;
+    if(owow.mark(w,w.value.replace(/\D/g,'').length<7,'Enter a WhatsApp number we can reach'))first=first||w;
+    if(first){first.focus();return;}
+    owow.submit($('submit1'),function(){go(3);$('s3').focus();});
+  });
+
+  var t=24*60+16, el=$('rec-t');
+  if(el && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    setInterval(function(){t++;el.textContent=[Math.floor(t/3600),Math.floor(t%3600/60),t%60].map(function(x){return String(x).padStart(2,'0')}).join(':');},1000);
+  }
+})();
+</script>
+</body>
+</html>
