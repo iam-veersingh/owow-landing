@@ -21,6 +21,8 @@ vercel          # preview, run from the repo root
 vercel --prod   # production
 ```
 
+**GitHub Pages:** every push to `main` publishes the site to https://iam-veersingh.github.io/owow-landing/ (the start page forwards to the Contributor page; the Captain page is at `/owow-landing/captain.html`). The workflow in `.github/workflows/pages.yml` publishes only the pages, CSS, JS and `assets/`, not the source folders.
+
 ## What's inside
 
 - `contributor.html`, `captain.html`: the two pages (generated, see "Editing the pages" below)
