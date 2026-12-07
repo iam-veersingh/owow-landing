@@ -517,7 +517,7 @@ def captain():
   </figure>
   <div class="fcards" data-stagger>%(cards)s</div>
   <div class="invite-row" data-reveal>
-    <p><span class="bracket">Who to invite</span> People who work with their hands and live in one of our 20 countries. They need a supported phone (iPhone 12 or newer, not 16e or 17e; Google Pixel 6 or newer; Samsung Galaxy S21 or newer) and an elastic phone head mount, which we reimburse up to $20 after their first 20 approved hours.</p>
+    <p><span class="bracket">Who to invite</span> People who work with their hands and live in one of our 20 countries. They need a supported phone (iPhone 12 or newer, Google Pixel 6 or newer, or Samsung Galaxy S21 or newer) and an elastic phone head mount, which we reimburse up to $20 after their first 20 approved hours.</p>
     <div class="invite-links"><button class="more" type="button" data-dialog="dlg-countries">See the 20 countries%(arr)s</button><button class="more" type="button" data-dialog="dlg-jobs">See all 15 jobs%(arr)s</button></div>
   </div>
 </section>
@@ -615,7 +615,7 @@ def captain():
         ("Do I need to know people already?", "No. Captains start conversations in shops, workshops and online groups. If you enjoy talking to people, you have what it takes, and the Captain group teaches you the pitch."),
         ("When and how am I paid?", "Twice a month, in US dollars."),
         ("Do I have to record anything myself?", "No. Your job is to find people and help them get started. If you also work with your hands, you can <a href=\"contributor.html\">record too</a>."),
-        ("What do the people I invite need?", "A job where they work with their hands, a home in one of our 20 countries, a supported phone (iPhone 12 or newer, not 16e or 17e; Google Pixel 6 or newer; Samsung Galaxy S21 or newer) and an elastic phone head mount. We reimburse the head mount up to $20 after their first 20 approved hours."),
+        ("What do the people I invite need?", "A job where they work with their hands, a home in one of our 20 countries, a supported phone (iPhone 12 or newer, Google Pixel 6 or newer, or Samsung Galaxy S21 or newer) and an elastic phone head mount. We reimburse the head mount up to $20 after their first 20 approved hours."),
         ("What is expected of me?", "Bring in at least one new contributor every month. If you have a slow month, tell the Captain group early and we will help you. Short breaks are fine if you let us know in advance. If you stop bringing in new contributors and do not tell us about a slow month or a break, we stop paying your earnings from your existing group."),
     ])))
     H.append(footer("Become a Captain"))
