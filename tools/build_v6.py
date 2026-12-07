@@ -304,7 +304,7 @@ def contributor():
     <div class="tile">
       <span class="q-ico">%(i_phone)s</span>
       <h3>You have a supported phone model</h3>
-      <p>iPhone 12 or newer (not 16e or 17e), Google Pixel 6 or newer, or Samsung Galaxy S21 or newer.</p>
+      <p>iPhone 12 or newer, Google Pixel 6 or newer, or Samsung Galaxy S21 or newer.</p>
       <p class="note">Other phone models cannot launch the recording app.</p>
     </div>
     <div class="tile">
@@ -390,7 +390,7 @@ def contributor():
         ("How do I get paid?", "Twice a month, in US dollars, by Wise or bank transfer."),
         ("Do I need to buy a head mount?", "Yes. Any elastic head mount that holds your phone at forehead level works. It takes at least 3 days to arrive. We reimburse it, up to $20, in a payout after your first 20 approved hours."),
         ("Will my face or voice be recorded?", "No. We only need your hands and tools. Keep customers and screens out of the frame, because clips that show them are not approved."),
-        ("Does my phone work?", "Supported models are iPhone 12 or newer (not 16e or 17e), Google Pixel 6 or newer, and Samsung Galaxy S21 or newer. Other models cannot run the recording app properly, so clips recorded on them cannot be approved."),
+        ("Does my phone work?", "Supported models are iPhone 12 or newer, Google Pixel 6 or newer, and Samsung Galaxy S21 or newer. Other phone models cannot launch the recording app."),
         ("How long are the clips?", "Between 1 and 30 minutes each. Each clip is reviewed within 3 to 5 business days."),
         ("Can I record at home?", "No. Only real work at a business counts. Construction work at a home under renovation is the exception."),
         ("Do I need my employer’s permission?", "Yes. Make sure you are allowed to record at your workplace. If you own the business, you can also onboard your team to record."),
