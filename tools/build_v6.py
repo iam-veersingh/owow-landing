@@ -9,7 +9,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_v5 as v5
 
 ROOT = v5.ROOT
-CSS_V, JS_V = "44", "31"
+CSS_V, JS_V = "45", "32"
 v5.CSS_V = CSS_V
 ico, ARR, CHK = v5.ico, v5.ARR, v5.CHK
 
@@ -73,6 +73,13 @@ def dialogs():
 
 
 # ------------------------------------------------------------------ forms
+# "Other phone models" can still finish the sign up; owow.js tags it "Phone not supported yet".
+PHONE_OPTS = """<option value="">Select your phone</option>
+            <optgroup label="iPhone"><option value="iphone-ok">iPhone 12 or newer</option></optgroup>
+            <optgroup label="Android"><option value="pixel-ok">Google Pixel 6 or newer</option><option value="samsung-ok">Samsung Galaxy S21 or newer</option></optgroup>
+            <option value="other-phone">Other phone models</option>"""
+
+
 def contributor_form(p, hero=False):
     h = "h2" if hero else "h3"
     return """<form class="form%(cls)s" id="%(p)s-form" data-form="contributor" novalidate%(attrs)s>
@@ -105,12 +112,15 @@ def contributor_form(p, hero=False):
       <div data-f="s3" hidden class="done" tabindex="-1">
         <span class="okb">%(chk)s</span>
         <h3>Answers sent. <span class="dim">Check WhatsApp.</span></h3>
-        <p class="t-2">A real person reviews your answers and replies in less than four hours with your invitation code, next steps and your hourly rate. Then:</p>
-        <ol><li>Order an elastic phone head mount. It is reimbursed up to $20 after your first 20 approved hours.</li><li>Install our recording app with your invitation code and record a 1 minute test.</li><li>Record your first paid clips, as early as this week.</li></ol>
+        <div data-f="s3-std">
+          <p class="t-2">A real person reviews your answers and replies in less than four hours with your invitation code, next steps and your hourly rate. Then:</p>
+          <ol><li>Order an elastic phone head mount. It is reimbursed up to $20 after your first 20 approved hours.</li><li>Install our recording app with your invitation code and record a 1 minute test.</li><li>Record your first paid clips, as early as this week.</li></ol>
+        </div>
+        <p class="t-2" data-f="s3-other" hidden>A real person reviews your answers and messages you on WhatsApp with your next steps.</p>
       </div>
       <p class="formfoot" data-f="foot">Answer in less than 4 hours · No fees, ever · <a href="https://owowlabs.ai/terms">Terms</a> and <a href="https://owowlabs.ai/privacy">privacy</a></p>
     </form>""" % dict(p=p, h=h, cls=" form-hero" if hero else "", attrs=" data-hero-form" if hero else "",
-                      phones=v5.PHONE_OPTS, arr=ARR, chk=CHK)
+                      phones=PHONE_OPTS, arr=ARR, chk=CHK)
 
 
 def captain_form(p, hero=False):
@@ -288,19 +298,21 @@ def contributor():
       <span class="q-ico">%(i_globe)s</span>
       <h3>You live in Latin America, South Africa or Ukraine</h3>
       <p>20 countries, from Mexico to Argentina.</p>
-      <button class="more" type="button" data-dialog="dlg-countries">See all 20 countries%(arr)s</button>
+      <div class="tile-more" id="q-countries" hidden><ul class="chips">%(countries)s</ul></div>
+      <button class="more" type="button" data-expand aria-expanded="false" aria-controls="q-countries" data-less="Show less"><span>See all 20 countries</span>%(arr)s</button>
     </div>
     <div class="tile">
       <span class="q-ico">%(i_phone)s</span>
       <h3>You have a supported phone model</h3>
       <p>iPhone 12 or newer (not 16e or 17e), Google Pixel 6 or newer, or Samsung Galaxy S21 or newer.</p>
-      <p class="note">Other phone models cannot run the recording app properly, so clips recorded on them cannot be approved.</p>
+      <p class="note">Other phone models cannot launch the recording app.</p>
     </div>
     <div class="tile">
       <span class="q-ico">%(i_wrench)s</span>
       <h3>You work with your hands</h3>
       <p>Cleaning, kitchens, construction, repair shops, factories, warehouses, salons and more.</p>
-      <button class="more" type="button" data-dialog="dlg-jobs">See all 15 jobs%(arr)s</button>
+      <div class="tile-more" id="q-jobs" hidden><ul class="tile-list">%(jobs)s</ul></div>
+      <button class="more" type="button" data-expand aria-expanded="false" aria-controls="q-jobs" data-less="Show less"><span>See all 15 jobs</span>%(arr)s</button>
     </div>
   </div>
 </section>
@@ -329,7 +341,9 @@ def contributor():
   </div>
 </section>
 """ % dict(chk=CHK, arr=ARR, form_h=contributor_form("h", hero=True), steps=steps_html, clip=clip_pov(), days=days_html,
-           habits=habits_html, i_globe=ico("i-globe"), i_phone=ico("i-phone"), i_wrench=ico("i-wrench")))
+           habits=habits_html, i_globe=ico("i-globe"), i_phone=ico("i-phone"), i_wrench=ico("i-wrench"),
+           countries="".join("<li>%s</li>" % c for c in v5.COUNTRIES),
+           jobs="".join("<li><b>%s</b><span>%s</span></li>" % j for j in v5.JOBS)))
 
     H.append("""
 <!-- FAQ -->
@@ -362,7 +376,7 @@ def contributor():
       <h2 id="apply-h">You already do the work. <span class="dim">Start getting paid to record it.</span></h2>
       <p class="t-2">Answer three questions. We review your answers and reply on WhatsApp in less than four hours with your invitation code, next steps and your hourly rate.</p>
       <ul class="rows">
-        <li>%(chk)s<span><b>An answer in less than four hours</b></span></li>
+        <li>%(chk)s<span><b>A follow up in less than four hours</b></span></li>
         <li>%(chk)s<span><b>Keep your job, record while you work</b></span></li>
         <li>%(chk)s<span><b>Record your first paid clips this week</b></span></li>
       </ul>
@@ -371,7 +385,7 @@ def contributor():
   </div>
 </section>
 </main>
-%(dialogs)s""" % dict(chk=CHK, arr=ARR, form_b=contributor_form("b"), dialogs=dialogs(), faq=faq([
+%(dialogs)s""" % dict(chk=CHK, arr=ARR, form_b=contributor_form("b"), dialogs="", faq=faq([
         ("How much do I earn?", "A fixed rate in US dollars for every approved hour. The rate depends on your country, and we send it to you after you apply, before you record anything."),
         ("How do I get paid?", "Twice a month, in US dollars, by Wise or bank transfer."),
         ("Do I need to buy a head mount?", "Yes. Any elastic head mount that holds your phone at forehead level works. It takes at least 3 days to arrive. We reimburse it, up to $20, in a payout after your first 20 approved hours."),
@@ -379,7 +393,7 @@ def contributor():
         ("Does my phone work?", "Supported models are iPhone 12 or newer (not 16e or 17e), Google Pixel 6 or newer, and Samsung Galaxy S21 or newer. Other models cannot run the recording app properly, so clips recorded on them cannot be approved."),
         ("How long are the clips?", "Between 1 and 30 minutes each. Each clip is reviewed within 3 to 5 business days."),
         ("Can I record at home?", "No. Only real work at a business counts. Construction work at a home under renovation is the exception."),
-        ("Do I need my employer’s permission?", "Yes. Make sure you are allowed to record at your workplace. If you own the business, you can record yourself and your team."),
+        ("Do I need my employer’s permission?", "Yes. Make sure you are allowed to record at your workplace. If you own the business, you can also onboard your team to record."),
         ("Who can I ask if I have a question?", "Our support team is always available on WhatsApp, in your language. Ask us anything, from setting up your test video to checking a payout."),
         ("What are the videos used for?", "They become training data for AI that learns how skilled manual work is done. Read our <a href=\"https://owowlabs.ai/privacy\">privacy policy</a> for the details."),
     ])))

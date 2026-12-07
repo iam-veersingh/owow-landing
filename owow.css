@@ -1106,7 +1106,7 @@ footer .legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(
 .hs-top{display:flex;justify-content:space-between;align-items:center;gap:var(--sp-3);margin-bottom:6px}
 .hs-top b{font-weight:500;font-size:var(--t-md);letter-spacing:-.01em}
 .hs-top .tag{flex:none}
-.how-steps p{font-size:var(--t-sm);color:var(--fg-3);line-height:1.55}
+.how-steps p{font-size:var(--t-sm);color:#C9C9C4;line-height:1.55}
 .how-media{position:sticky;top:96px;display:flex;flex-direction:column;gap:var(--sp-4);align-items:flex-start}
 .how-media .clip{margin:0;width:100%}
 .how-cap{font-family:var(--mono);font-size:var(--t-2xs);letter-spacing:.08em;line-height:1.7;text-transform:uppercase;color:var(--fg-3)}
@@ -1171,6 +1171,19 @@ footer .legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(
 .more svg{width:14px;height:14px;transition:transform var(--ease)}
 .more:hover{color:var(--accent-hi)}
 .more:hover svg{transform:translateX(2px)}
+.tile-more{padding-top:var(--sp-1)}
+.tile-more:not([hidden]){animation:tileOpen .28s cubic-bezier(.2,.7,.2,1)}
+@keyframes tileOpen{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.tile-more .chips li{font-size:var(--t-sm);padding:7px 12px}
+.tile-list{list-style:none;margin:0;padding:0}
+.tile-list li{display:flex;flex-direction:column;gap:2px;padding:10px 0;border-top:1px solid var(--line)}
+.tile-list li:first-child{border-top:0;padding-top:0}
+.tile-list b{font-weight:500;font-size:var(--t-sm);line-height:1.35;color:var(--fg)}
+.tile-list span{font-size:var(--t-xs);line-height:1.45;color:var(--fg-2)}
+.more[aria-expanded] svg{transform:rotate(90deg)}
+.more[aria-expanded]:hover svg{transform:rotate(90deg) translateX(2px)}
+.more[aria-expanded="true"] svg,.more[aria-expanded="true"]:hover svg{transform:rotate(-90deg)}
+@media (prefers-reduced-motion:reduce){.tile-more:not([hidden]){animation:none}}
 @media (max-width:900px){.tiles{grid-template-columns:1fr}}
 
 /* ---------- dialogs ---------- */

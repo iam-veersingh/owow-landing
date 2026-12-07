@@ -125,8 +125,12 @@
       } else if (e) { e.remove(); el.removeAttribute('aria-describedby'); }
       return bad;
     },
-    // TODO(launch): replace the timeout with the real POST, then call done() on success.
-    submit: function (btn, done) {
+    // TODO(launch): replace the timeout with the real POST of `data`, then call done() on success.
+    // `data` holds every form field plus `form` ("contributor" or "captain") and `tags`. Store the tags with the
+    // sign up: "Phone not supported yet" marks people on other phone models, to contact when their phone is supported.
+    submit: function (btn, data, done) {
+      if (typeof data === 'function') { done = data; data = {}; }
+      window.owow.lastSubmission = data;
       var html = btn.innerHTML;
       btn.setAttribute('aria-busy', 'true');
       btn.innerHTML = '<span class="spin" aria-hidden="true"></span>Sending';
@@ -555,6 +559,7 @@
   var PROGRAM = [["Argentina","+54"],["Belize","+501"],["Bolivia","+591"],["Brazil","+55"],["Chile","+56"],["Colombia","+57"],["Costa Rica","+506"],["Ecuador","+593"],["El Salvador","+503"],["Guatemala","+502"],["Honduras","+504"],["Mexico","+52"],["Nicaragua","+505"],["Panama","+507"],["Paraguay","+595"],["Peru","+51"],["South Africa","+27"],["Ukraine","+380"],["Uruguay","+598"],["Venezuela","+58"]];
   var JOBS = ["Commercial cleaning","Restaurants and commercial kitchens","Food production","Hotels","Construction and renovation","Plumbing, HVAC and electrical","Vehicle service and repair","Warehouses and logistics","Manufacturing and production","Workshops and fabrication","Farm and field work","Industrial laundry","Event setup and teardown","Hair salons and barbershops","Retail and stores"];
   var OK_PHONES = ["iphone-ok", "pixel-ok", "samsung-ok"];
+  var TAG_OTHER_PHONE = "Phone not supported yet";
   var ALL = ("Afghanistan|93;Albania|355;Algeria|213;Andorra|376;Angola|244;Antigua and Barbuda|1;Argentina|54;Armenia|374;Australia|61;Austria|43;Azerbaijan|994;Bahamas|1;Bahrain|973;Bangladesh|880;Barbados|1;Belarus|375;Belgium|32;Belize|501;Benin|229;Bhutan|975;Bolivia|591;Bosnia and Herzegovina|387;Botswana|267;Brazil|55;Brunei|673;Bulgaria|359;Burkina Faso|226;Burundi|257;Cambodia|855;Cameroon|237;Canada|1;Cape Verde|238;Central African Republic|236;Chad|235;Chile|56;China|86;Colombia|57;Comoros|269;Congo|242;Costa Rica|506;Côte d’Ivoire|225;Croatia|385;Cuba|53;Cyprus|357;Czechia|420;DR Congo|243;Denmark|45;Djibouti|253;Dominica|1;Dominican Republic|1;Ecuador|593;Egypt|20;El Salvador|503;Equatorial Guinea|240;Eritrea|291;Estonia|372;Eswatini|268;Ethiopia|251;Fiji|679;Finland|358;France|33;Gabon|241;Gambia|220;Georgia|995;Germany|49;Ghana|233;Greece|30;Grenada|1;Guatemala|502;Guinea|224;Guinea-Bissau|245;Guyana|592;Haiti|509;Honduras|504;Hong Kong|852;Hungary|36;Iceland|354;India|91;Indonesia|62;Iran|98;Iraq|964;Ireland|353;Israel|972;Italy|39;Jamaica|1;Japan|81;Jordan|962;Kazakhstan|7;Kenya|254;Kiribati|686;Kosovo|383;Kuwait|965;Kyrgyzstan|996;Laos|856;Latvia|371;Lebanon|961;Lesotho|266;Liberia|231;Libya|218;Liechtenstein|423;Lithuania|370;Luxembourg|352;Madagascar|261;Malawi|265;Malaysia|60;Maldives|960;Mali|223;Malta|356;Marshall Islands|692;Mauritania|222;Mauritius|230;Mexico|52;Micronesia|691;Moldova|373;Monaco|377;Mongolia|976;Montenegro|382;Morocco|212;Mozambique|258;Myanmar|95;Namibia|264;Nauru|674;Nepal|977;Netherlands|31;New Zealand|64;Nicaragua|505;Niger|227;Nigeria|234;North Macedonia|389;Norway|47;Oman|968;Pakistan|92;Palau|680;Palestine|970;Panama|507;Papua New Guinea|675;Paraguay|595;Peru|51;Philippines|63;Poland|48;Portugal|351;Puerto Rico|1;Qatar|974;Romania|40;Russia|7;Rwanda|250;Saint Kitts and Nevis|1;Saint Lucia|1;Saint Vincent and the Grenadines|1;Samoa|685;San Marino|378;São Tomé and Príncipe|239;Saudi Arabia|966;Senegal|221;Serbia|381;Seychelles|248;Sierra Leone|232;Singapore|65;Slovakia|421;Slovenia|386;Solomon Islands|677;Somalia|252;South Africa|27;South Korea|82;South Sudan|211;Spain|34;Sri Lanka|94;Sudan|249;Suriname|597;Sweden|46;Switzerland|41;Syria|963;Taiwan|886;Tajikistan|992;Tanzania|255;Thailand|66;Timor-Leste|670;Togo|228;Tonga|676;Trinidad and Tobago|1;Tunisia|216;Turkey|90;Turkmenistan|993;Tuvalu|688;Uganda|256;Ukraine|380;United Arab Emirates|971;United Kingdom|44;United States|1;Uruguay|598;Uzbekistan|998;Vanuatu|678;Venezuela|58;Vietnam|84;Yemen|967;Zambia|260;Zimbabwe|263")
     .split(";").map(function (x) { var p = x.split("|"); return [p[0], "+" + p[1]]; });
 
@@ -573,6 +578,15 @@
   function ccOf(sel) { var o = sel.selectedOptions && sel.selectedOptions[0]; return (o && o.dataset.cc) || "+"; }
   function guess(sel) { if (GUESS && [].some.call(sel.options, function (o) { return o.value === GUESS; })) sel.value = GUESS; }
   var mark = function (el, bad, msg) { return window.owow.mark(el, bad, msg); };
+  function payload(form, kind, extra) {
+    var d = { form: kind };
+    $$("input[name],select[name]", form).forEach(function (el) {
+      if (el.type === "radio" && !el.checked) return;
+      d[el.name] = el.value;
+    });
+    for (var k in extra) d[k] = extra[k];
+    return d;
+  }
 
   /* twin forms (hero + bottom) share what the visitor typed, so nobody types twice */
   function mirror(form, kind) {
@@ -602,7 +616,7 @@
       var cOk = c.value !== "other", jOk = j.value !== "other", pOk = OK_PHONES.indexOf(p.value) > -1;
       var no = function (t, d) { return '<div class="verdict no"><svg aria-hidden="true"><use href="#i-info"/></svg><span><b>' + t + "</b>" + d + "</span></div>"; };
       v.innerHTML = (cOk && jOk && pOk) ? '<div class="verdict ok"><svg aria-hidden="true"><use href="#i-chk"/></svg><span><b>You match all three.</b>One more step: tell us where to send your answer.</span></div>'
-        : (cOk && jOk) ? no("Your phone is not supported.", "Other phone models cannot run the recording app properly, so clips recorded on them cannot be approved. You can still leave your details.")
+        : (cOk && jOk) ? ""
         : no("We are not in your " + (!cOk ? "country" : "job type") + " yet.", "Leave your details and we will message you when we are.");
     }
     function refresh() {
@@ -633,7 +647,12 @@
       if (mark(n, !n.value.trim(), "Enter your name")) first = first || n;
       if (mark(w, w.value.replace(/\D/g, "").length < 7, "Enter a WhatsApp number we can reach")) first = first || w;
       if (first) { first.focus(); return; }
-      window.owow.submit(f(form, "submit"), function () { go(3); steps[3].focus(); });
+      var otherPhone = OK_PHONES.indexOf(p.value) < 0;
+      var data = payload(form, "contributor", { country_code: ccOf(c), phone_supported: !otherPhone, tags: otherPhone ? [TAG_OTHER_PHONE] : [] });
+      window.owow.submit(f(form, "submit"), data, function () {
+        f(form, "s3-std").hidden = otherPhone; f(form, "s3-other").hidden = !otherPhone;
+        go(3); steps[3].focus();
+      });
     });
     go(1); refresh();
   }
@@ -659,7 +678,7 @@
       if (mark(w, w.value.replace(/\D/g, "").length < 7, "Enter a WhatsApp number we can reach")) first = first || w;
       if (hrs && hrs.tagName === "SELECT" && mark(hrs, !hrs.value, "Choose your hours")) first = first || hrs;
       if (first) { first.focus(); return; }
-      window.owow.submit(f(form, "submit"), function () {
+      window.owow.submit(f(form, "submit"), payload(form, "captain", { country_code: ccOf(c), tags: [] }), function () {
         f(form, "s1").hidden = true; f(form, "head").hidden = true; f(form, "foot").hidden = true;
         var d = f(form, "s2"); d.hidden = false; d.focus();
       });
@@ -752,6 +771,16 @@
   });
 
   /* ---------- "See all" dialogs (countries, jobs) ---------- */
+  $$("[data-expand]").forEach(function (b) {
+    var panel = document.getElementById(b.getAttribute("aria-controls")), label = b.querySelector("span");
+    if (!panel || !label) return;
+    var more = label.textContent, less = b.getAttribute("data-less") || "Show less";
+    b.addEventListener("click", function () {
+      var open = b.getAttribute("aria-expanded") !== "true";
+      b.setAttribute("aria-expanded", open ? "true" : "false");
+      panel.hidden = !open; label.textContent = open ? less : more;
+    });
+  });
   $$("[data-dialog]").forEach(function (b) {
     b.addEventListener("click", function (e) {
       var d = document.getElementById(b.getAttribute("data-dialog"));

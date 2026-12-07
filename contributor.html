@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="owow.css?v=44">
+<link rel="stylesheet" href="owow.css?v=45">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -103,8 +103,9 @@
         <div class="field"><label for="h-phone">Which phone do you have?</label>
           <select class="input" id="h-phone" data-f="phone" name="phone_model" required>
             <option value="">Select your phone</option>
-            <optgroup label="iPhone"><option value="iphone-ok">iPhone 12, 13, 14, 15, 16 or 17</option><option value="iphone-e">iPhone 16e or 17e</option><option value="iphone-old">iPhone 11 or older</option></optgroup>
-            <optgroup label="Android"><option value="pixel-ok">Google Pixel 6 or newer</option><option value="samsung-ok">Samsung Galaxy S21 or newer</option><option value="android-other">Another Android phone</option></optgroup>
+            <optgroup label="iPhone"><option value="iphone-ok">iPhone 12 or newer</option></optgroup>
+            <optgroup label="Android"><option value="pixel-ok">Google Pixel 6 or newer</option><option value="samsung-ok">Samsung Galaxy S21 or newer</option></optgroup>
+            <option value="other-phone">Other phone models</option>
           </select></div>
         <div class="field"><label for="h-job">What is your job?</label><select class="input" id="h-job" data-f="job" name="job" required><option value="">Select your job</option></select></div>
         <div data-f="verdict" aria-live="polite"></div>
@@ -124,8 +125,11 @@
       <div data-f="s3" hidden class="done" tabindex="-1">
         <span class="okb"><svg aria-hidden="true"><use href="#i-chk"/></svg></span>
         <h3>Answers sent. <span class="dim">Check WhatsApp.</span></h3>
-        <p class="t-2">A real person reviews your answers and replies in less than four hours with your invitation code, next steps and your hourly rate. Then:</p>
-        <ol><li>Order an elastic phone head mount. It is reimbursed up to $20 after your first 20 approved hours.</li><li>Install our recording app with your invitation code and record a 1 minute test.</li><li>Record your first paid clips, as early as this week.</li></ol>
+        <div data-f="s3-std">
+          <p class="t-2">A real person reviews your answers and replies in less than four hours with your invitation code, next steps and your hourly rate. Then:</p>
+          <ol><li>Order an elastic phone head mount. It is reimbursed up to $20 after your first 20 approved hours.</li><li>Install our recording app with your invitation code and record a 1 minute test.</li><li>Record your first paid clips, as early as this week.</li></ol>
+        </div>
+        <p class="t-2" data-f="s3-other" hidden>A real person reviews your answers and messages you on WhatsApp with your next steps.</p>
       </div>
       <p class="formfoot" data-f="foot">Answer in less than 4 hours · No fees, ever · <a href="https://owowlabs.ai/terms">Terms</a> and <a href="https://owowlabs.ai/privacy">privacy</a></p>
     </form>
@@ -221,19 +225,21 @@
       <span class="q-ico"><svg aria-hidden="true"><use href="#i-globe"/></svg></span>
       <h3>You live in Latin America, South Africa or Ukraine</h3>
       <p>20 countries, from Mexico to Argentina.</p>
-      <button class="more" type="button" data-dialog="dlg-countries">See all 20 countries<svg aria-hidden="true"><use href="#i-arr"/></svg></button>
+      <div class="tile-more" id="q-countries" hidden><ul class="chips"><li>Argentina</li><li>Belize</li><li>Bolivia</li><li>Brazil</li><li>Chile</li><li>Colombia</li><li>Costa Rica</li><li>Ecuador</li><li>El Salvador</li><li>Guatemala</li><li>Honduras</li><li>Mexico</li><li>Nicaragua</li><li>Panama</li><li>Paraguay</li><li>Peru</li><li>South Africa</li><li>Ukraine</li><li>Uruguay</li><li>Venezuela</li></ul></div>
+      <button class="more" type="button" data-expand aria-expanded="false" aria-controls="q-countries" data-less="Show less"><span>See all 20 countries</span><svg aria-hidden="true"><use href="#i-arr"/></svg></button>
     </div>
     <div class="tile">
       <span class="q-ico"><svg aria-hidden="true"><use href="#i-phone"/></svg></span>
       <h3>You have a supported phone model</h3>
       <p>iPhone 12 or newer (not 16e or 17e), Google Pixel 6 or newer, or Samsung Galaxy S21 or newer.</p>
-      <p class="note">Other phone models cannot run the recording app properly, so clips recorded on them cannot be approved.</p>
+      <p class="note">Other phone models cannot launch the recording app.</p>
     </div>
     <div class="tile">
       <span class="q-ico"><svg aria-hidden="true"><use href="#i-wrench"/></svg></span>
       <h3>You work with your hands</h3>
       <p>Cleaning, kitchens, construction, repair shops, factories, warehouses, salons and more.</p>
-      <button class="more" type="button" data-dialog="dlg-jobs">See all 15 jobs<svg aria-hidden="true"><use href="#i-arr"/></svg></button>
+      <div class="tile-more" id="q-jobs" hidden><ul class="tile-list"><li><b>Commercial cleaning</b><span>Offices, hospitals, schools, malls</span></li><li><b>Restaurants and commercial kitchens</b><span>Cooking, prep, dishwashing</span></li><li><b>Food production</b><span>Bakeries, packing, processing</span></li><li><b>Hotels</b><span>Housekeeping, laundry, maintenance</span></li><li><b>Construction and renovation</b><span>Masonry, carpentry, painting, finishing</span></li><li><b>Plumbing, HVAC and electrical</b><span>Installation and repair</span></li><li><b>Vehicle service and repair</b><span>Mechanics, bodywork, tires</span></li><li><b>Warehouses and logistics</b><span>Picking, packing, loading</span></li><li><b>Manufacturing and production</b><span>Assembly lines, machine operation</span></li><li><b>Workshops and fabrication</b><span>Welding, metalwork, woodwork</span></li><li><b>Farm and field work</b><span>Planting, harvesting, sorting</span></li><li><b>Industrial laundry</b><span>Washing, folding, pressing</span></li><li><b>Event setup and teardown</b><span>Stages, furniture, lighting</span></li><li><b>Hair salons and barbershops</b><span>Cutting, styling, coloring</span></li><li><b>Retail and stores</b><span>Stocking, packing, displays</span></li></ul></div>
+      <button class="more" type="button" data-expand aria-expanded="false" aria-controls="q-jobs" data-less="Show less"><span>See all 15 jobs</span><svg aria-hidden="true"><use href="#i-arr"/></svg></button>
     </div>
   </div>
 </section>
@@ -278,7 +284,7 @@
       <details><summary>Does my phone work?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>Supported models are iPhone 12 or newer (not 16e or 17e), Google Pixel 6 or newer, and Samsung Galaxy S21 or newer. Other models cannot run the recording app properly, so clips recorded on them cannot be approved.</p></details>
       <details><summary>How long are the clips?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>Between 1 and 30 minutes each. Each clip is reviewed within 3 to 5 business days.</p></details>
       <details><summary>Can I record at home?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>No. Only real work at a business counts. Construction work at a home under renovation is the exception.</p></details>
-      <details><summary>Do I need my employer’s permission?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>Yes. Make sure you are allowed to record at your workplace. If you own the business, you can record yourself and your team.</p></details>
+      <details><summary>Do I need my employer’s permission?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>Yes. Make sure you are allowed to record at your workplace. If you own the business, you can also onboard your team to record.</p></details>
       <details><summary>Who can I ask if I have a question?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>Our support team is always available on WhatsApp, in your language. Ask us anything, from setting up your test video to checking a payout.</p></details>
       <details><summary>What are the videos used for?<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>They become training data for AI that learns how skilled manual work is done. Read our <a href="https://owowlabs.ai/privacy">privacy policy</a> for the details.</p></details>
     </div>
@@ -301,7 +307,7 @@
       <h2 id="apply-h">You already do the work. <span class="dim">Start getting paid to record it.</span></h2>
       <p class="t-2">Answer three questions. We review your answers and reply on WhatsApp in less than four hours with your invitation code, next steps and your hourly rate.</p>
       <ul class="rows">
-        <li><svg aria-hidden="true"><use href="#i-chk"/></svg><span><b>An answer in less than four hours</b></span></li>
+        <li><svg aria-hidden="true"><use href="#i-chk"/></svg><span><b>A follow up in less than four hours</b></span></li>
         <li><svg aria-hidden="true"><use href="#i-chk"/></svg><span><b>Keep your job, record while you work</b></span></li>
         <li><svg aria-hidden="true"><use href="#i-chk"/></svg><span><b>Record your first paid clips this week</b></span></li>
       </ul>
@@ -317,8 +323,9 @@
         <div class="field"><label for="b-phone">Which phone do you have?</label>
           <select class="input" id="b-phone" data-f="phone" name="phone_model" required>
             <option value="">Select your phone</option>
-            <optgroup label="iPhone"><option value="iphone-ok">iPhone 12, 13, 14, 15, 16 or 17</option><option value="iphone-e">iPhone 16e or 17e</option><option value="iphone-old">iPhone 11 or older</option></optgroup>
-            <optgroup label="Android"><option value="pixel-ok">Google Pixel 6 or newer</option><option value="samsung-ok">Samsung Galaxy S21 or newer</option><option value="android-other">Another Android phone</option></optgroup>
+            <optgroup label="iPhone"><option value="iphone-ok">iPhone 12 or newer</option></optgroup>
+            <optgroup label="Android"><option value="pixel-ok">Google Pixel 6 or newer</option><option value="samsung-ok">Samsung Galaxy S21 or newer</option></optgroup>
+            <option value="other-phone">Other phone models</option>
           </select></div>
         <div class="field"><label for="b-job">What is your job?</label><select class="input" id="b-job" data-f="job" name="job" required><option value="">Select your job</option></select></div>
         <div data-f="verdict" aria-live="polite"></div>
@@ -338,24 +345,17 @@
       <div data-f="s3" hidden class="done" tabindex="-1">
         <span class="okb"><svg aria-hidden="true"><use href="#i-chk"/></svg></span>
         <h3>Answers sent. <span class="dim">Check WhatsApp.</span></h3>
-        <p class="t-2">A real person reviews your answers and replies in less than four hours with your invitation code, next steps and your hourly rate. Then:</p>
-        <ol><li>Order an elastic phone head mount. It is reimbursed up to $20 after your first 20 approved hours.</li><li>Install our recording app with your invitation code and record a 1 minute test.</li><li>Record your first paid clips, as early as this week.</li></ol>
+        <div data-f="s3-std">
+          <p class="t-2">A real person reviews your answers and replies in less than four hours with your invitation code, next steps and your hourly rate. Then:</p>
+          <ol><li>Order an elastic phone head mount. It is reimbursed up to $20 after your first 20 approved hours.</li><li>Install our recording app with your invitation code and record a 1 minute test.</li><li>Record your first paid clips, as early as this week.</li></ol>
+        </div>
+        <p class="t-2" data-f="s3-other" hidden>A real person reviews your answers and messages you on WhatsApp with your next steps.</p>
       </div>
       <p class="formfoot" data-f="foot">Answer in less than 4 hours · No fees, ever · <a href="https://owowlabs.ai/terms">Terms</a> and <a href="https://owowlabs.ai/privacy">privacy</a></p>
     </form>
   </div>
 </section>
 </main>
-
-<dialog class="dlg" id="dlg-countries" aria-labelledby="dlg-c-h">
-  <div class="dlg-head"><div><span class="label">Who qualifies</span><h3 id="dlg-c-h">Our 20 countries</h3></div><button class="dlg-x" type="button" data-dialog-close aria-label="Close"><svg aria-hidden="true"><use href="#i-x"/></svg></button></div>
-  <ul class="chips"><li>Argentina</li><li>Belize</li><li>Bolivia</li><li>Brazil</li><li>Chile</li><li>Colombia</li><li>Costa Rica</li><li>Ecuador</li><li>El Salvador</li><li>Guatemala</li><li>Honduras</li><li>Mexico</li><li>Nicaragua</li><li>Panama</li><li>Paraguay</li><li>Peru</li><li>South Africa</li><li>Ukraine</li><li>Uruguay</li><li>Venezuela</li></ul>
-  <p class="dlg-foot">Live somewhere else? Leave your details in the form and we will message you when we open there.</p>
-</dialog>
-<dialog class="dlg dlg-wide" id="dlg-jobs" aria-labelledby="dlg-j-h">
-  <div class="dlg-head"><div><span class="label">Who qualifies</span><h3 id="dlg-j-h">All 15 jobs</h3></div><button class="dlg-x" type="button" data-dialog-close aria-label="Close"><svg aria-hidden="true"><use href="#i-x"/></svg></button></div>
-  <ul class="jobs-list two"><li><span><b>Commercial cleaning</b><span>Offices, hospitals, schools, malls</span></span></li><li><span><b>Restaurants and commercial kitchens</b><span>Cooking, prep, dishwashing</span></span></li><li><span><b>Food production</b><span>Bakeries, packing, processing</span></span></li><li><span><b>Hotels</b><span>Housekeeping, laundry, maintenance</span></span></li><li><span><b>Construction and renovation</b><span>Masonry, carpentry, painting, finishing</span></span></li><li><span><b>Plumbing, HVAC and electrical</b><span>Installation and repair</span></span></li><li><span><b>Vehicle service and repair</b><span>Mechanics, bodywork, tires</span></span></li><li><span><b>Warehouses and logistics</b><span>Picking, packing, loading</span></span></li><li><span><b>Manufacturing and production</b><span>Assembly lines, machine operation</span></span></li><li><span><b>Workshops and fabrication</b><span>Welding, metalwork, woodwork</span></span></li><li><span><b>Farm and field work</b><span>Planting, harvesting, sorting</span></span></li><li><span><b>Industrial laundry</b><span>Washing, folding, pressing</span></span></li><li><span><b>Event setup and teardown</b><span>Stages, furniture, lighting</span></span></li><li><span><b>Hair salons and barbershops</b><span>Cutting, styling, coloring</span></span></li><li><span><b>Retail and stores</b><span>Stocking, packing, displays</span></span></li></ul>
-</dialog>
 <div class="mcta"><a class="btn btn-primary btn-lg btn-block" href="#apply" data-to-form>Check if I qualify<svg aria-hidden="true"><use href="#i-arr"/></svg></a></div>
 
 <footer class="frame foot-simple">
@@ -363,6 +363,6 @@
   <span><a href="https://owowlabs.ai/terms">Terms</a> · <a href="https://owowlabs.ai/privacy">Privacy</a> · <a href="https://www.linkedin.com/company/owow-talents/">LinkedIn</a> · <a href="https://x.com/OwowTalents">X</a></span>
 </footer>
 
-<script src="owow.js?v=31"></script>
+<script src="owow.js?v=32"></script>
 </body>
 </html>

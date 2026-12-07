@@ -74,7 +74,7 @@ Not in the repo (too large, and third-party):
 
 ## Before launch
 
-- Forms do not submit anywhere yet. Hook them up in `owow.js` at `owow.submit` (marked `TODO(launch)`). Each page has two copies of the same form (hero and bottom); both use that one function.
+- Forms do not submit anywhere yet. Hook them up in `owow.js` at `owow.submit` (marked `TODO(launch)`). Each page has two copies of the same form (hero and bottom); both use that one function. Every submission carries `form`, all the field values and `tags`. Save the tags with the sign up: people who choose "Other phone models" are tagged `Phone not supported yet`, so you can contact them when their phone is supported.
 - Captain page, Angel band: replace the dashed placeholders (`<span class="fill">…</span>`, including the photo or video slot) with Angel's real details and numbers.
 - When you change `owow.css` or `owow.js`, bump the `?v=` number in both HTML files so browsers fetch the new version.
 
