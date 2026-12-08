@@ -1307,6 +1307,17 @@ footer .legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(
 .invite-links{display:flex;gap:var(--sp-5);flex:none;padding-top:2px}
 .invite-links .more{margin-top:0}
 @media (max-width:900px){.invite-row{flex-direction:column;gap:var(--sp-3)}.invite-links{flex-wrap:wrap;gap:var(--sp-3) var(--sp-5)}}
+.invite-more{margin-top:var(--sp-4);padding:var(--sp-5);border-radius:var(--r-md);background:var(--panel);border:1px solid var(--line)}
+.invite-more:not([hidden]){animation:tileOpen .28s cubic-bezier(.2,.7,.2,1)}
+.invite-more .label{display:flex;margin-bottom:var(--sp-4)}
+.invite-more .chips li{font-size:var(--t-sm);padding:7px 12px}
+.invite-more .jobs-list{margin-bottom:calc(-1 * var(--sp-4))}
+.invite-more .jobs-list b{font-size:var(--t-md)}
+.invite-more .jobs-list span span{color:var(--fg-2)}
+.invite-more .jobs-list li:nth-child(-n+3){border-top:0;padding-top:0}
+@media (max-width:1000px){.invite-more .jobs-list li:nth-child(3){border-top:1px solid var(--line);padding-top:var(--sp-4)}}
+@media (max-width:760px){.invite-more{padding:var(--sp-4)}.invite-more .jobs-list li:nth-child(2){border-top:1px solid var(--line);padding-top:var(--sp-4)}}
+@media (prefers-reduced-motion:reduce){.invite-more:not([hidden]){animation:none}}
 
 /* ---------- Captain · who we are looking for ---------- */
 .who{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:var(--sp-6);align-items:start}
@@ -1317,7 +1328,7 @@ footer .legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(
 .trait2 .tick{width:20px;height:20px;border-radius:5px;border:1px solid var(--line-3);display:grid;place-items:center;color:transparent;margin-top:1px;transition:background var(--ease),border-color var(--ease),color var(--ease)}
 .trait2 .tick svg{width:12px;height:12px}
 .trait2 b{display:block;font-size:var(--t-sm);font-weight:500;line-height:1.35}
-.trait2 > span:last-child > span{display:block;margin-top:3px;font-size:var(--t-xs);line-height:1.45;color:var(--fg-3)}
+.trait2 > span:last-child > span{display:block;margin-top:3px;font-size:var(--t-xs);line-height:1.45;color:#C9C9C4}
 .trait2[aria-pressed="true"]{border-color:var(--accent-line);background:linear-gradient(180deg,rgba(255,90,31,.12),rgba(255,90,31,.02)),var(--panel)}
 .trait2[aria-pressed="true"] .tick{background:var(--accent);border-color:var(--accent);color:var(--paper-ink)}
 .traits-cta{display:flex;align-items:center;gap:var(--sp-4);flex-wrap:wrap;margin-top:var(--sp-2)}

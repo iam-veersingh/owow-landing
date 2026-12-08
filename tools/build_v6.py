@@ -9,7 +9,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_v5 as v5
 
 ROOT = v5.ROOT
-CSS_V, JS_V = "45", "32"
+CSS_V, JS_V = "46", "32"
 v5.CSS_V = CSS_V
 ico, ARR, CHK = v5.ico, v5.ARR, v5.CHK
 
@@ -53,23 +53,6 @@ def faq(items):
     return "\n      ".join(
         '<details%s><summary>%s<span class="pm"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary><p>%s</p></details>'
         % (" open" if i == 0 else "", q, a) for i, (q, a) in enumerate(items))
-
-
-def dialogs():
-    countries = "".join("<li>%s</li>" % c for c in v5.COUNTRIES)
-    jobs = "".join("<li><span><b>%s</b><span>%s</span></span></li>" % j for j in v5.JOBS)
-    x = ico("i-x")
-    return """
-<dialog class="dlg" id="dlg-countries" aria-labelledby="dlg-c-h">
-  <div class="dlg-head"><div><span class="label">Who qualifies</span><h3 id="dlg-c-h">Our 20 countries</h3></div><button class="dlg-x" type="button" data-dialog-close aria-label="Close">%s</button></div>
-  <ul class="chips">%s</ul>
-  <p class="dlg-foot">Live somewhere else? Leave your details in the form and we will message you when we open there.</p>
-</dialog>
-<dialog class="dlg dlg-wide" id="dlg-jobs" aria-labelledby="dlg-j-h">
-  <div class="dlg-head"><div><span class="label">Who qualifies</span><h3 id="dlg-j-h">All 15 jobs</h3></div><button class="dlg-x" type="button" data-dialog-close aria-label="Close">%s</button></div>
-  <ul class="jobs-list two">%s</ul>
-</dialog>
-""" % (x, countries, x, jobs)
 
 
 # ------------------------------------------------------------------ forms
@@ -384,8 +367,7 @@ def contributor():
     %(form_b)s
   </div>
 </section>
-</main>
-%(dialogs)s""" % dict(chk=CHK, arr=ARR, form_b=contributor_form("b"), dialogs="", faq=faq([
+</main>""" % dict(chk=CHK, arr=ARR, form_b=contributor_form("b"), faq=faq([
         ("How much do I earn?", "A fixed rate in US dollars for every approved hour. The rate depends on your country, and we send it to you after you apply, before you record anything."),
         ("How do I get paid?", "Twice a month, in US dollars, by Wise or bank transfer."),
         ("Do I need to buy a head mount?", "Yes. Any elastic head mount that holds your phone at forehead level works. It takes at least 3 days to arrive. We reimburse it, up to $20, in a payout after your first 20 approved hours."),
@@ -427,7 +409,7 @@ def captain():
         ("Work when you have time", "Recruit in person or online, on your own schedule. Keep your job and do this on the side."),
     ]
     reasons_html = "".join('<li><span class="n">%02d</span><span><b>%s</b><p>%s</p></span></li>' % (i + 1, t, d) for i, (t, d) in enumerate(reasons))
-    cards = [("i-search", "Find", "Visit workshops, restaurants, hotels and factories, or post online to find people who work with their hands."),
+    cards = [("i-search", "Find", "Visit shops, restaurants, hotels and factories, or post online to find people who work with their hands."),
              ("i-box", "Onboard", "Help them get a head mount, set up the app and record their first clip."),
              ("i-dollar", "Earn", "You earn on every approved hour they record. Paid in US dollars, twice a month."),
              ("i-support", "Get support", "Join the Captain group on WhatsApp to get the support you need, whenever you need it.")]
@@ -518,10 +500,14 @@ def captain():
   <div class="fcards" data-stagger>%(cards)s</div>
   <div class="invite-row" data-reveal>
     <p><span class="bracket">Who to invite</span> People who work with their hands and live in one of our 20 countries. They need a supported phone (iPhone 12 or newer, Google Pixel 6 or newer, or Samsung Galaxy S21 or newer) and an elastic phone head mount, which we reimburse up to $20 after their first 20 approved hours.</p>
-    <div class="invite-links"><button class="more" type="button" data-dialog="dlg-countries">See the 20 countries%(arr)s</button><button class="more" type="button" data-dialog="dlg-jobs">See all 15 jobs%(arr)s</button></div>
+    <div class="invite-links"><button class="more" type="button" data-expand aria-expanded="false" aria-controls="inv-countries" data-less="Hide countries"><span>See the 20 countries</span>%(arr)s</button><button class="more" type="button" data-expand aria-expanded="false" aria-controls="inv-jobs" data-less="Hide jobs"><span>See all 15 jobs</span>%(arr)s</button></div>
   </div>
+  <div class="invite-more" id="inv-countries" hidden><span class="label">Our 20 countries</span><ul class="chips">%(countries)s</ul></div>
+  <div class="invite-more" id="inv-jobs" hidden><span class="label">All 15 jobs</span><ul class="jobs-list">%(jobs)s</ul></div>
 </section>
-""" % dict(chk=CHK, arr=ARR, play=ico("i-play"), i_store=ico("i-store"), form_h=captain_form("h", hero=True), reasons=reasons_html, cards=cards_html))
+""" % dict(chk=CHK, arr=ARR, play=ico("i-play"), i_store=ico("i-store"), form_h=captain_form("h", hero=True), reasons=reasons_html, cards=cards_html,
+           countries="".join("<li>%s</li>" % c for c in v5.COUNTRIES),
+           jobs="".join("<li><span><b>%s</b><span>%s</span></span></li>" % j for j in v5.JOBS)))
 
     H.append("""
 <!-- WHO WE ARE LOOKING FOR -->
@@ -607,12 +593,12 @@ def captain():
     %(form_b)s
   </div>
 </section>
-</main>
-%(dialogs)s""" % dict(chk=CHK, arr=ARR, traits=traits_html, form_b=captain_form("b"), dialogs=dialogs(),
+</main>""" % dict(chk=CHK, arr=ARR, traits=traits_html, form_b=captain_form("b"),
                       i_up=ico("i-userplus"), i_ma=ico("i-msg-alert"), i_pause=ico("i-pause"), faq=faq([
         ("How do I earn?", "You earn on every approved hour recorded by the people who signed up with your link, for as long as they keep recording. You never earn for sign ups alone."),
         ("Where can I recruit?", "Anywhere. Recruit in person or online, in your neighborhood or beyond. The people you invite need to live in one of our 20 countries."),
-        ("Do I need to know people already?", "No. Captains start conversations in shops, workshops and online groups. If you enjoy talking to people, you have what it takes, and the Captain group teaches you the pitch."),
+        ("Can I be a Captain if I do not live in one of the 20 countries?", "Yes. You can live anywhere, as long as the people you bring in live in one of our 20 countries."),
+        ("Do I need to know people already?", "No. Captains start conversations in shops and online groups. If you enjoy talking to people, you have what it takes, and the Captain group teaches you the pitch."),
         ("When and how am I paid?", "Twice a month, in US dollars."),
         ("Do I have to record anything myself?", "No. Your job is to find people and help them get started. If you also work with your hands, you can <a href=\"contributor.html\">record too</a>."),
         ("What do the people I invite need?", "A job where they work with their hands, a home in one of our 20 countries, a supported phone (iPhone 12 or newer, Google Pixel 6 or newer, or Samsung Galaxy S21 or newer) and an elastic phone head mount. We reimburse the head mount up to $20 after their first 20 approved hours."),
